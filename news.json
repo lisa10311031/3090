@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:18:46.715Z",
+  "generatedAt": "2026-12-04T10:54:19.847Z",
   "languages": [
     "zh",
     "en",
@@ -17,63 +17,98 @@
       "items": {
         "zh": [
           {
-            "title": "《上市類股資金流向4-1》電子零件類股比重(31.85%)",
+            "title": "碳化矽與氮化鎵角色日益重要",
+            "summary": "",
+            "source": "電子工程專輯",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmMxclVvMFYwdGlLdjdMejRxWmYxVzBRcFFybzBwZURKcnZGYXA0UEIzV1Y5dkZUWElZTmZ6ZHk2WXdTRnBYVDREM0JlOW16UTh2VkRVUS1reTZHdHN3elltNzBUZXBGS2QzN3pGR0dBVzd5dnRPOWtrVEJfQTA1ai1hR0JmVUtGMEMybHo3QUVwUQ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "《類股行情2-1》電子零件股跌4.0%；資訊服務股漲4.6%",
             "summary": "",
             "source": "富聯網",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQURIQ2l1S0dWLWwwQ05jUjBlVGh4UFU4bzNXWEI1OV9BcElmeExEUVBXWGx5dDBZb3ZPYm04WVJja09vSkZHX3VpbEtaLWVPTzlWYnhtZXpCVlU2NXpxUVFCNEJSWS1Odm9NZWwwUmFTYXVMNktCVG9TejJFMDF3SExTMmlDcEJw?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFE5Zk41Um15NTdSU3h0SU5NNWwwRlk3bGlXVkJfYVRkR0xGc1IxZlRFeVl2SFRJbHdRNTNuZXQ3Z3Y1RUpxZVZjYzRCSmo2dGxmSWFKS0FtMWthbXowMHlqN2g3eGtWcVJUNk9hMWlZeWh6d3NPdm1HejBKLUJscFFrU05UUEUw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Rohm推出小型化二輪車引擎控制IC，由印度主導開發、對應300cc級車款",
+            "title": "〈陸股盤後〉創業板指領跌 滬指連二黑 力守3600點大關",
             "summary": "",
-            "source": "BigGo 財經",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vbTFGTjdfOGt4Y2cteTBBRWNGVkN0elR3OHgyYU82amZqSlAwR0VOVUUtNGEwRkVlY0lZa3RzNnhqUjYzeG0tOE9fdlY0dGltX0NoSkZvYjZlc3A0UkE3bDhhTkM3VVg5NkozR19qOUpWWG0yWG1FY3NR?oc=5",
-            "date": "2026-12-03"
+            "source": "鉅亨網",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aVHNtOUZNZHhwZlhKTDl2WXBCRXNyVVdRWFJPeC1FX3lYWkwwSmV0aXRtNDRUNVdHa3NTSkxyRmhvcHNSYWFWMjJYenlBU2M?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "日本不只押注2/3奈米製程 先進封裝、GPU載板與光電融合同步布局",
-            "summary": "",
-            "source": "DIGITIMES",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzMxaFdGTTlZc2ZBQzRWOVRPWm5xS0dSTHg0SkY1Q0FvNFozZm56ZHZvVjZWN0RaSmRtRTZUTVRTc2Z0azJqTkpad2o0WE95Y0JkOWhzaUlsMTUwQzVVT2dzclFqYnZtV25YejlrVWhnN0gxckRwdmFscXFxN1Y4MEZ5UjAxOTNWdHJmLUFB?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "國巨收購芝浦電子滿週年 執行長宣示拚綜效拉抬成長率至20%",
-            "summary": "",
-            "source": "樂聯網",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhLXlCYWFEajZ0dGtHS1RuS2FIMUs2TGRFQVpSdnVneXBlYlpLQU9PeEhobTRrdWRSZWxobVpIUUcya0hpVmNxbVBYWQ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "全球智能製造電子產品博覽會在澳門舉辦",
-            "summary": "",
-            "source": "hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsdUJ6Ny1rRTdTU0dNR18xOGxJMUQ2eDE2YXp3MmVIUDRQNXBNQzFaWlppRmlxSkdKc3ZfaWh0REZqS2xXYjhZVVR5YzhSV0I4ZmxzcjMyVlVWcTkxaWw1UlNqNGZVZ1BaeU5JdHd5NA?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "港股收評：尾盤突現拉昇！恒指升1%，生物科技股強勢",
+            "title": "盤中速報 - 金像電(2368)股價殺至跌停，跌停價863.0元，成交11,822張",
             "summary": "",
             "source": "TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43YUd0WE9TdnJHbTVWWkFoQTNSck5pLTJpb3F4bm5NMXgxdV8wa1FacnI3ZTVFYkp0dUg0dFJxcWY3R3JYakZRZUNja1ZsaVdaYkVia1Q5OTdMTXBRM2QyU2w1ZzBRX3NYZ0E?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QcDVmbzVaOWFmTGpfTG1xWXlLZ3RCdi1lalJVOEtxMllRS0pwX1pqbTFyeUhxU1pBTURjUTZTR2RRNW9RVk53SzZBWlJtcVFpUVA2MGNiYldUaDhkRUVQZTIwZmM?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【即時新聞】廣宇攜手3M研發光通訊技術，AI帶動光模組升級商機爆發！",
+            "title": "三星電機帶頭漲價！被動元件概念股有哪些？國巨、華新科4大台股供應鏈一表看",
             "summary": "",
-            "source": "CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZl9yenlwTzNDMmVndjgtRDc4WS1zUDdzT2pXUHBVWTRuWFZ6LU5KLUZnTHJQUHozUUd4VU90MzRteFdUaWpmbE1pM2VwdjhGdFZ5Z2dkZDY2S01iMXQyeVdtNFBWd0RRMkVHa0hrRXFNU2VDZHlTRXVZT3kwY2VZTG9zMmo0R0s1X2ZCVExqRWE?oc=5",
-            "date": "2026-12-03"
+            "source": "數位時代",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZBbFRvaEpQS0QxMjU0dm5pX0R6MVl2cHoxd21aaldtYzlmWDZ2Q0ZkdW1oNE9ncl9uMzctZDdLd2tUbkNleFdrTmxMX3dfUk0yTGRvX3JsXzlMQmg3Ny11UmJSYzNiYmdQTFpXcXdLSUZyRnNDUlh0M3RIYnlHd1ozWi1EZVZTdVhIRUozT0NFc0JVMHRIQnJzR2RhUQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Rapidus力拚2027年2奈米量產 政府資金、國際設備商與人才齊聚北海道",
+            "title": "【台股收市】台股下挫2.61%，逾700隻股份下跌 作者 Investing.com",
             "summary": "",
-            "source": "DIGITIMES",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUprNjc1REhEanVSaDUzS19WWW50dEM1UEpFOUhvMUZjOVU5Y2Q0bklqODBKYldYMG9wSktiX2tNQ0xyNWpVOFRYMDF6Q2VwdFNaLXY5dVkxTkFhWWZqby1MTjJDVVZfbkc1VjZxek9vZXVNQkY0TFp5SXNDUERsRy1SLWZFeGI3VUNPeVdB?oc=5",
-            "date": "2026-12-03"
+            "source": "Investing.com 香港 - 股市報價& 財經新聞",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9relN6WUVENlVHdHh3LUlTemFnZEVVRFlKSmRnUjdiYWppZFJRQ1ZxdWl0T21hSnlENmlPdjVYODNNSmJfQjdGcXh5WG1WUXkxMkRiUU5ldUdPV0hCWjV0Y0U1a1c0VHZHUXNfaWNjdEg?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "蔡天鳳案判刑｜蔡的七人車無行車紀錄儀 鄺港傑助查時對答惹懷疑",
+            "summary": "",
+            "source": "香港01",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ja1ZkSFphOHdTN3BNeHhkeGQ0VHBUNU9JSWdXcnBUcWVoc1g1ZHhYUmdNSzRMOEViaC1YMFpPd2x1Y2hWU1dtZzB3WUtuQQ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "DIGITIMES:公告本公司115年第1次股東臨時會通過解除新任董事競業禁止之限制",
+            "summary": "",
+            "source": "鉅亨網",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lbDZkNVhQTnByMElhYWlpWXVXdTZRblFKNHlQMDlWWnlZekJpaEdoVThWUW91WTVKTUIyOEpRaEZ3RTF2eFA1SEQ3ZWVIS1k?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
+          {
+            "title": "Remotely operated water-driven robotic hand combines strength and flexibility",
+            "summary": "",
+            "source": "EurekAlert!",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80OThpcUFDR3FfWEZPbjd0R0lYWVIxYUljWlEzOXZCYndPLUo5TkFZZk5vMkN1SnI2a2ppaTBPQ3VpSGtkb1lXOWRmLTRKSzlSWW14eUlaZkx2YzYw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Semi Survey Finds Widening PCB and Electronic Component Lead Times",
+            "summary": "",
+            "source": "Circuits Assembly",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDRVWGtaNVZ3eTNINkNOZ0xWZEF3d29uTHkyTko2UnVlalNLbkM5OWJhWmpOSEd3OUZOMnFvYldPdnYxbnIwbUxQeTUzbVYwVm16SHFrS1U4ODhvT19MVGVOMjRzLVBpb09EUzdsTXdvUlYyUk9nNFdoTmdQTmlVelNGMWdST0lrckxjRk9FOWxnamlLRmU0bkYxWWRBcmQ0MUROY3BNVzhDalEySjg0Z0ZxSFZ3eWZvLUZhRXlwWTExcUNPeGFfeWQzSzNSdw?oc=5",
+            "date": "2026-12-03"
+          },
+          {
+            "title": "Carriage Shoppe Shares Guidance on What Drivers Should Review Before Taking Their Vehicle Home After Collision Repair",
+            "summary": "",
+            "source": "Democrat and Chronicle",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNc2UtUVlmMERKeWxfVGJ1T0IxUWZIU1JKNGlYZGVmU0x2cmFNeHFna1FDOHhacC1tbGd0dW84ZnI1c0RGOVZReVQ4cDh3YTN0bWNlbUJxbkhJWVpXMTc4ZGRZOXN4Mmc2TmdwMU5ZVHFXV1RqNF9FT3M0QjU0cklyTTNGVS1GNzhpVUZoRXRRMkstbnpVVlJkYUJtcnR5VjRwYUpCVVozRzlYSkNsaENqR2lRT1hQT1ZRVW9lQWFPblFzeklzRjJ0eGdyMUVnR0JsTGNBSE1hRGxsemdRdmQzR1k2dEVkSXBvdk9TMWtpNld3bXU1NUl5TlF5cGZpWDVJdWNYQlhMWGpCdVNhR2pZ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "TDK Corporation (6762.T) stock price, news, quote and history",
+            "summary": "",
+            "source": "Yahoo Finance UK",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZlpydjdlcF9fVjJDTzd3YUlMVWdCbF9JVGsyTGdhY2poSHV0NEswUUFHSkNpcFdWbnFlZ0gyeUhERmE2a0JKbDJyV19WTTVVRmpWSA?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "IGBT Module Supplier Ranking: A Ranked Comparison for Industrial Buyers",
+            "summary": "",
+            "source": "EIN Presswire",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVU9BdVZSYk5INjBfamdFdGVaTEtMbTY3T2ZYMXRoSUtqTmV6SWplaHVtdmJONFFKUHplMGZ3MEVFLXFLTzBaQXNyN2NqR2sxT3hhSTZGZ1dBNUJyYWdFY0psWE1OdjJ0bnZkZThWLWcyQXhJUzhFN01WNFdBVTJHNDR3N2RtaUJUQmZ0dmJVWFZialFBY1hvZGpBTGZSdVpDbW9YSUJYQ21ZeGJBMzRjb3FleWtJQTRO?oc=5",
+            "date": "2026-12-04"
+          },
           {
             "title": "How Asian Auto Tech Suppliers in Mexico Avoid US Tariff Penalties",
             "summary": "",
@@ -89,104 +124,69 @@
             "date": "2026-12-03"
           },
           {
-            "title": "Yucatán Seeks Chinese Investment",
+            "title": "Circuit Boards Made from Leaf Skeletons: TUD's Leaftronics Group Wins the 2026 Federal Ecodesign Award",
             "summary": "",
-            "source": "MEXICONOW",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SYy1qQ3dsQl8yV0xuZVcxb0lGWjZ4dDR2RFA2QkRZSTVnUFNRcENsalRody1mWjZWakRXdDRhcEVRTF9URFJSNjV1UVdXTGhpd0pyQ2RBc3JVZVUwRzZCMzVra0xPWVk?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
-            "summary": "",
-            "source": "EE Times",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2dxcVFBc25UbHF3NDBWZHhOSTQzRjVPUEMwb0treTlXc21MUk9tVWh6ZG5PMnBRdXVqUGQxNlBpejNBOW5zNnNEbzk1dWVoaFJndm5jOVF1VThDSmlOa3ZiYzdZb0dxdVlxR1BLRm03WUZTZ3FNb0EwVzc0YlNNcUptbzJJRW02R2NodENJNTlmY3NTSGcxalV1QTRLOWZU?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "The \"Dawn\" of Putin: Russia is in the final stages of building a satellite system that threatens not only Ukraine but every EU country",
-            "summary": "",
-            "source": "https://theins.press/en",
-            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aOG5NdlNlRklfUHNKMnlsV1d5ekpabXRpQTc0UVlmVTlUdDlSd29sZkZ2bnV4MzR1dVlMREZoRWtaTWl2Wl80QW9R?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Is Solder’s Role Starting to Shrink in Cars?",
-            "summary": "",
-            "source": "Embedded Computing Design",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1AzdG5FWGVqUWoxdnJMQzRPY29FUklKWk51RGtITnVqa3M0SWh4TnJsYmJEZDdfSlBucWN5UXVQb3pXVWJxaXV6V1F6a2Z1YWxXWmlnaE5LXzAtWDNEOUJwNnRqVC1PZzJ5ZXhKUEtrdHRzdVlFaWI2dTNhZDBVVnF1U3ZCQ3VUa0x4NERySmhQRDU3blpXaFJBSXA4c3BsS3pBMkY2LXlhSmFS?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Collision Center 1 Golden Valley Shares Questions to Ask Before Repairs Begin",
-            "summary": "",
-            "source": "Milwaukee Journal Sentinel",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVhkOTlUb2xpWlI5TmE2SHl1Rkd5c3QzeDI2U0dsalk2R29Bcm5jNVBBaWsyM2ZGZnMyRkFlVFlIQmlpTUZNVWVuNG92U0x4UXdwV2RDNS1GYzBhMmR6UFFsQWxTMi12RENDSWZsclg3UXNsU3ZnNDZCMnlQUmNOMGFYc0xRc0FfOEFmX19IenpQSlhGNTVTU183RG5zcnlUTVR3QWZwMGJnOGtRTVl5Njl0Q0wyeE5NV0ZaQXdFY1RudGphMllfNkd3?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Stanislav Kondrashov on Carbon and Its Remarkable Contribution to Scientific and Technological Progress",
-            "summary": "",
-            "source": "Vocal",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXhjS2pJNDJ2SkNsdmY1bjR3OG1yNlNrMG04Z2hxdjlvNWJERmdHMm5oeFhZbVpmaVBMYkpVTzdpd0Q4V2cwM1FYZTRRRlJFNE1aZE9iTk9aTnVuN1lNX3FXUzh0VHNyMlNidThVM1I3eHAya3hkckRjdlhFQjlabEJOaWQwQnJFWlBVeDFyM0xScUcxbHVpemdyV2ZuMDJVMm1TRW9paEtLNjIwX21SRTBfY0dscGluMmNOUk1sOWdha2o0Nm8xMEVB?oc=5",
-            "date": "2026-12-03"
+            "source": "chemeurope.com",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObFJtTHNRU3lyaWdaTjFabEdDRTNQaEVhZjB1N2s0S2F0Zy1INWJSM2FXYUk0OXRNYkliUk9QU0JFakdIWkJ5ZmMyMHJnTmVZeF9NcG9PNEUzbzRBZnZoQVBBdGFpQXh6aENkRjl0TEdOZWRxTUdNLUZEdWIwRDYtbHRKQUN3V040a05ZcW9zQ0lHRUY0MUpEcHhpdnhEbk9IYTVNRFF2bjNuQ2tXOHRKUG1UaHJ3blNvMXltRHYwU1dEaGtIa1dpWTl0U2gwOW1vVVZLaHJrTHIyTkdxNW1WVklGYw?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "ja": [
           {
-            "title": "ニデックが電子部品子会社を米投資ファンドに売却、中核事業へ資本集中：製造マネジメントニュース",
+            "title": "電子部品で巻き起こる業界再編",
             "summary": "",
-            "source": "MONOist",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16LTVtR29ObUVWa2JjSFIzYWQ0enZZNE92Ynl4dG5HVmxnWV9NWHRTNFQ0ZmtCT0otMW8xdzl6NlRZMS1IZ3lVZ1Exc3BjQVo1N1g4OVNSbGZxbzRNQm13dTBJLW1ZamdBU2Fqa2lVOA?oc=5",
-            "date": "2026-12-03"
+            "source": "産業タイムズ社",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTjQ4aFZCMnVFNGgyMks1cUZHUGJnMHdaSGU5Z1hRdE5UUWJFb1d6RlR2VVAzeEdQeFRMVzhacmhwT0g1aG5qcHgwUDVOSGNVdjA1dTNYdzdHRWhjN0E?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ローム、二輪車の小型エンジン制御用ドライバーICを開発 駆動回路や電源を1チップに集積 ECUの回路を簡素化",
+            "title": "半導体があっても製品が作れない？ 基板や電子部品の納期長期化が深刻に SEMI調査",
             "summary": "",
-            "source": "電波新聞デジタル",
-            "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOY19xdXpGNUw3T2VFMkZIWW9CWUNKd1AwNXBtamdwQ1RISzV2d3lXdUJpS2JRMWNWQ2tvNTNua2F5NXU4eDNNSWd3WDd5amsxMzAwb0Eyb1pPaWlqZEdtWmo5Y2kzS0hsOVBhYmRMVHViRmcxczg2M0xFbjN3UGNqc1N1Tk5kZW1Wejk1Q2tvd2VZOFZGSjdHeUZ2MXF1TnBuY3VoWlF3YmNYdEJRcUFXc0UwS2hxRHZ2dk40MkEtcTNkbDRGRTNHSWpvQmNVQ2daVUVaT2gydlcwazNPODFQdEpGNGota2dqVTZLWS1kMDJaRG1pd0NaN2o1Sm16M3FuZEhTbDltYk4xRVA2b2VJcnFZd3hIbTVaeFhNNFZrQkUzWnFHbE5DWmxtRDNOUVBwRmpqWmdBSGFzZjhCMUVpeE54QzRQYUNxanRvckpuUWNzWG5ZWllYd1ZFNU9sTDg0bmlWeUF0bzlHVXZsY1M0azh6OXR2cC1xS1U1RW8zejI3enZHc2Z1bnowT3QtaGp6MzBOdXdEUDQ0bVV1R0pFZk9ZMjBxU3ZvN3VSRmttOGJlYjlySEkwUGNKdDFtOFpZVW1DUFRxSTJjNG1HR0JFTWxBS3lGajNYdENLZ2NqWlVJTTFZeDBncV9vWlM3OUNrRmg1LWVwMHhVLW9ZaU40OGFWd05iWkxyZ3JVXzV6UXJmQ3pJb2ppak9xeDNXUjFhVlVGUmZUekFCQzBMQVhEdGtiMHVjUW1rZnFDNGZqZ1NmclA5MjFV?oc=5",
-            "date": "2026-12-03"
+            "source": "マイナビニュース",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41T05FSUVCWFJfM1g2Vy1jbVJHcUtObjZEb3pseEQwdlY3QTQzVXNPeDI2Tk92RGxrVW1IZ2RrUHBDRll4WjFKbW9sZzVNcGNGcGxWM2JLYUY4a0dVelhTcFZMc042cXB4?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ローム、二輪車エンジン制御ICを小型化 インド主導で開発・300cc級に対応",
+            "title": "CDP 2026年Aリスト公表 日本企業の評価はどう変わった？ 業種別・分野別に前年比較",
+            "summary": "",
+            "source": "ESG Journal",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdDNmUFY1YmRkYlVPOWhNa0d5cVBWRmNtTDUwa3QxZTY5WXl5SU5tYURlVU1DREYzT0dDRkM4alhTOFFlb29Wc01ueUx2RU9DS1FETXU5RQ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "2027年3月期第2四半期決算説明会",
             "summary": "",
             "source": "BigGo ファイナンス",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wUEY1aWlpUnRQcGVZVzBCRTlIUmctN3gxQ1dnSHZxRXlkOFNPeHd5QUxhUXp6c0VPbWdIeWpFNWhGZXRqZ2FNdjBwYzNsS096ZGxsQVVHR1dhSkFHUlJsNEJCWS1JWHVTT1lSVjNzakFHd0d3?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YclBPYkFfTDJlc0FyUE1WSEw5ak1rSEFtRXNKNDd2RHp3SVY1UEMtZmZad1h5cmNiZS1rRXM4cWpGVkFySVE1ZzJUa2xLMGVEY1k1TGRWNTQ0SGUtQTZuQUlUZk5QQ0xHNkJPUmw5RWlQeENnRWFabDdKbzM?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ニデックコンポーネンツ、ドンナイで新工場を本格稼働［日系］",
+            "title": "ピーバンドットコム、量産案件の増加や部品調達の利用拡大で上期増収増益 「GUGEN Hub」を軸に継続生産市場を開拓",
             "summary": "",
-            "source": "VIETJOベトナムニュース",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsa1ByM0lxMEtwWC1mNTl6VFBfTUFienRfWVhmN2l1XzJyNkJZN0xBMFhPZ09zVFFicG9HNFk0cTk4cnVMNmJHNXFLY3B3QkF0Y0Nvb3pCemk1NlFYTmplMENtbw?oc=5",
-            "date": "2026-12-03"
+            "source": "みんかぶ",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBscXVxU3JyN1hTNGFra3N0VUFTWFBDbHdGcXZoYTNOT3dTTGNVWUJkUVl5dW5XR2RxZ2R6NkZzQzUxWW5KQnFfUA?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "加賀電 Research Memo（2）：半導体・電子部品の独立系商社から、設計・製造まで担う企業へ",
+            "title": "エチオピア首相、大統領に 憲法改正、平和賞アビー氏",
             "summary": "",
-            "source": "ｄメニューニュース",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU3VTdEpZVnF6cVcta05NWlp3MjV5WmlXcHByU3VMRkhKcmg5SjlTOTJmTUxWT2FsOGlQb0JJMGlEbFZ6ckxzSmU4alBvOWlVV2h3Zm5SNnJINEg0X29lUWExUkNKSjQ3X1RkSUdpVmZ0YzlDWEg0T0ZoRWR3Q0ZjVko5ZlN3b1BHZ3hTUNIBjAFBVV95cUxPU3VTdEpZVnF6cVcta05NWlp3MjV5WmlXcHByU3VMRkhKcmg5SjlTOTJmTUxWT2FsOGlQb0JJMGlEbFZ6ckxzSmU4alBvOWlVV2h3Zm5SNnJINEg0X29lUWExUkNKSjQ3X1RkSUdpVmZ0YzlDWEg0T0ZoRWR3Q0ZjVko5ZlN3b1BHZ3hTUA?oc=5",
-            "date": "2026-12-03"
+            "source": "信濃毎日新聞デジタル",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Xa082YWo3bklTakFTYV9pSnZMSUlEWjMyTFVsR2JXNml4VWZIemhrX1hVMHVYOE1yQU5IRExKN0xrV3ZFV0U0UkV5RFY4M3poWXNjSkF6d29Qci1YdmpQaDdEQkNFQVFKdThv?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "シャープから取得の津の工場に計420億投資 日東電工、半導体基板を製造へ：ニュース",
-            "summary": "",
-            "source": "中日BIZナビ",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTdQQnk0NTQtOUw2RjgzbDR3SlBFNzU5UlB6MS01UnM0bXMyY2lDdkdlMlpHOEF5Tmp1Rkhja3VtVGFUY3RKbUxEVl9FUXIyMFk1QTlwX29RZVNjejh3?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "自動車用チップ抵抗器の世界市場（2026年～2032年）、市場規模（厚膜チップ抵抗器、薄膜チップ抵抗器、合金チップ抵抗器）・分析レポートを発表",
+            "title": "貨物運送保険市場、2035年に925億9000万米ドルへ拡大予測 国際物流の再編が生み出す新たなリスク管理ビジネス",
             "summary": "",
             "source": "Newscast.jp",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ibHpucTZDMXRVdVU2Ykg3NVlzZzlpVHZGcTFUUmlNMXV0RjRjdVFzQU5zckxrbTdOejZZUG1selc0NW1Oc0pNYi1EbEtNN2c?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90UjVwNzRxYjdTcWpraHJaemZZNXBacFlLNnY1UU5vUGxHVElRNlR0WUV0STE4UVRrdU1WWmMzR05ZZVFFd3g5R3FTLTFBQkE?oc=5",
             "date": "2026-12-03"
           },
           {
-            "title": "丸文とVisitech、12月16日から開催の「TCT Japan」に共同出展",
+            "title": "【2026年12月最新】ベトナム勤務新規求人まとめ",
             "summary": "",
-            "source": "ニコニコニュース",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xNWtkQlpWdzRXaVB0MEFjU05sRklsb3dOOEtha0t1dXBXQ3Q4aV9PMlE5NW9DMTUyblc1YS1BSHhZLUkzNjFfZ0FET0gwaWhST19pZ0lWeXFkTnhrcXFOcVF3YjhiUS12?oc=5",
-            "date": "2026-12-03"
+            "source": "クイックベトナム",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnZ5V2tKRE8yODZlNjFUM2Jqb281bDVGdW5zZ09YRGxzMnJpajQ1UlIzQ0I4X1VGelliMncteG16VUt5NkJ6ZGc5NVpOWHl6TDVrUGpIMDZQWjRwYXpqeUVyVy02RmtLdmJaWkFEQUhGMm1Ec3BjWGI0cjJmX1FhR1FYQnFfVzNndFlIdW5KVHduaWxpc2c?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -202,63 +202,77 @@
       "items": {
         "zh": [
           {
-            "title": "輝達已站上地緣政治核心！延攬前情報官員組團隊 黃仁勳：5年前根本沒想過",
+            "title": "特朗普超級政治行動委員會中期選舉豪擲4.71億美元，仍難阻慘",
             "summary": "",
-            "source": "鉅亨網",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54MTI4azhsd1MyUVE1Q0lmWkNiWFhOTmk3YjlscDBGa3ZGdVpqMkpNcHFnZE1pZno5ai0zcm1ueHFFYkxrWTVXZWdzTmNXZlE?oc=5",
-            "date": "2026-12-03"
+            "source": "群益期貨",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2I2ZUNFdGozcXNvWWtzcTNWeTNmaThnVnU0YVNJQlo5Um1jejF5THZnV0pMYTlMZmhqRExYM1lXTXNkUjZmeHpnMEk3ZVFfTWJRYmxQWE5BU3Fpd2lVbG1KZEZMNkswakRCeUtuSzYyeHRHU2lUUGg5YXJxVENsRWtKYmZOUHBwN3ZUZmVhUQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "選後壓力症候群：當政治成敗的集體焦慮在全球蔓延，公民該如何化解？",
+            "title": "華府政治風暴與北士科如期動工：看懂輝達「雙軌並行」背後的台灣戰略價值",
             "summary": "",
-            "source": "轉角國際udn Global",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sVU5CSGx4cy1zeUdYQWo4YllENHlneFU5bUJKMFBIcGpVT0F5bjhrYl8xMmlCX3VhMTBqNUp4OTlhZ21TVUNVYWlQTG5ickJyMFphWFlpcUVaV3k2ZWVNV1o4RkdmTk5sRGdz0gFrQVVfeXFMT2xVTkJIbHhzLXN5R1hBajhiWUQ0eWd4VTltQkowUEhwalVPQXluOGtiXzEyaUJfdWExMGo1Sng5OWFnbVNVQ1VhaVBMbmJyQnIwWmFYWWlxRVpXeTZlZU1XWjhGR2ZOTmxEZ3M?oc=5",
-            "date": "2026-12-03"
+            "source": "PeoPo 公民新聞",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RMUwwZkpBTDVsc2NDMEF3QjlLWHByZUVfVFJfc0R0QlBmM0trc2x3OUU0aWQzak1PbGhqX3FuUzVwV2RwZS0wVw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "「很對不起我家人！」財經專家突表態政治立場 曝媽洗腎到一半還想看阿扁",
+            "title": "民團揭九合一選戰境外資訊操作AI政治短影音引關注| 政治",
+            "summary": "",
+            "source": "中央社 CNA",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VbmJDbXlBVVg3cXEyNi14dVNuUDMteVlSQnhzOWVUMDhTTERET2ZyVU14WW5CVzA4SFBmU3lVV0JKU1BZREgwMm5uYUJBSWE3clQ2Z2NMX0hmbkJBZWFn?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "政治模糊何異於騙選票？",
+            "summary": "",
+            "source": "草根影響力新視野",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fRzcyVUZHNGJtMGRySFlYUDFrTTBIaFE1QVZ2Ymo5OUFfWklFd0ZFeHEwcXlCZC1iTV8wLWIzNEdMQjB2a05WdzJR?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "【劉東皋專欄】以江啟臣為例淺論台灣民選政治人物應有的可親特質",
             "summary": "",
             "source": "Yahoo新聞",
-            "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOTmhnUG9rN1JDWTdfRVhrTmJRZ2lVOUVYRFFvN1NDZ2xiakJibUxIN0N4YnF0bW9ITjhsTHFwU3pWZTE0N3dteW1FSkppN1NHQTNHSFpabk9SY0RkeU5FV0poVXBpMHh6SXRJUG14bGxvelU2cXlMQldTZGJvVmJ3MjlkOWRjWWp1aHp5ZDlKOFlFMkt3OG9UQXB3a2VaS2dibTZmVDVBSmJ5QUhmSk1lalc4TlpncnJTbElkenZsOFppWl9KaFhUTUk4WVUzNXZxZTNVSWU1TVN5Y2lqc0VOYzluQ244M0t6dTRoOHFwY195QTFoeWdnTFREVU1vSzlmdW1QUW01T3JWd3VkWTk0UTlVSGlUX1dOYklIVVVrR1dWbm9BRXF1SldYWFNodTd1alI3WjFlblE0OUdzUnVXa2swa2VRZzRtODJickgwWEtObVk1Z191VmRxRXgyNXE5a25YckxWSncxQThDWkNNRTlBQ3MyRHZCZFdXMkJpY0U5R2pWaHRVTWxPeEEyNkl6N2YxMkxyOE5FUWdNeG8zbzZrU0tKWjRydWFlUDR1R0hrNEU?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNLV9DbjVnOWJTSzllYUo5N0gwY29GTTV1X1pBbzFzU1VtQzdlRDh2RXBpa1ppb1pISEJ1ejlZdEh2M0dYVW1MYXlCN2ZiS3gyMWhldjBhajJYMjkzQU16YndDYmRvZ1Z1d1Fwcm4tb1Y2TEREamtTZDV5STBCUDdzVVVERFRXbnUxQ0Zsbjg3dm5YdG9oRDVPVExfVGtROWFFZWVkbWtLX0psVDViWlpvaUUwUnRIM0NRQU5kSTAtakJOOFpHMnJLT3BzTjM3QlFybDJnUkVaa0drVTFmc0VQYlF2T09nUElPRUFrSHZIdmM5QkhfVHdhYTlnWXF1SmNPbEk5TlRMUXMyMUJsdmVycW1pa3lOSkpodVNmQ3I4NVVKN29ObENkWmpmbllac3Y5bEFydTNrTWlXNmtnbG1jQmIwc19NZUhVN3BNQ3hndmdzZGtSV0Y5T1ZtOEMzS2pqT3hqV0VTNnFlOXVFSkpZV2NHVURSV2dxbkhQU2FlSzM2V0ZxakVQZHF4RGxoNlhwcmEtWFZiNjVvdUpYRTBMQXFIU1M?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "AI熱潮點燃「億萬富豪政治經濟圈」：從川普關稅到房市利率、能源資本版圖全面洗牌",
+            "title": "日官房長官稱高市以政治資金支付化妝費無問題",
             "summary": "",
-            "source": "CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEFXUllXNDN4cDJRQ3JQVjdsa2E3Nk1VUUg2RlUwazdPM01NWHYxNUNlVGdBblNxSFVPX282SktYZXY4aXFVc0RLYnBjdEp2Vmg0VEctckFwaGlmOG9xUUpTR0hZOXV6LXFkOXRId281MWwzd0lRd2pMUzBWai1pMUF3V2JGamZ6NnB0OThn?oc=5",
-            "date": "2026-12-03"
+            "source": "共同網",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UMDJIMk9hYVh3WlVLY0JpZVpZUHBraDBRSnFnVU9jRjh0b0ZzRHlwZDhuZ0tkOUxRWmhKZnlQVGlZWTM4LVh2ZnlxdnVHa1pQdU9KRzJKdUk?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "當政治宣傳越來越低劣：牛津2026年度詞彙「AI垃圾宣傳」（Slopaganda）",
+            "title": "喊台南補選「地方派系不能取代政黨政治」 郭國文澄清：沒針對特定對象| 2026九合一選舉",
             "summary": "",
-            "source": "VERSE雜誌",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxVFBvMmZYS2lWbXRncDV6cGVKcWVzNWd4ZW9aenlydFY1YndWUWxYY3ZnUHdpcXJtSnNWTGZlaWRFb2p2Z0t1RGhUZzdzRF9Ra1FwMlNOT0x5Vklzd3c?oc=5",
-            "date": "2026-12-03"
+            "source": "UDN",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43Um1xYnNEYkhucnUtMVh4WVd3VVdXTDNXUktSVkh0WUI1b2FIeG1WQjFSZlJtMy1fUUNkazgzYzFMRmhjMXMwM2VoeGw1Z3MtRUl0c0RLNmY?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "全球金融市場波動升溫政治與通膨成外匯市場主軸- 言論",
+            "title": "誰是新竹縣真正的「母雞」？陳見賢的動向牽動藍綠白布局",
             "summary": "",
-            "source": "工商時報",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yY3VZVDgtQ1JsNUp5WEtoejdXRV9oaDc2S3U5U0tudEZCYzdpbE9Jc0F6TE1rWW1xb0lUb21OaTZ6cXZnU0p2YUNRMnl5QTFjN1kwYl9uVVdIdXdUVnlJ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "共和黨參議員里基茨提議向英偉達董事會成員發傳票 委員會兩黨領導人贊成",
-            "summary": "",
-            "source": "RFI",
-            "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNTXQxdm1sTDEyMG9CTE9MRkQyMmxrczJGWWp1WDdvN0p2blhtNDVNczBhZER0eEZlcTM5TGotb3VacnozczJYdkV0cTB0d2hUNE5ySzZsTWdkb3VQZzg0NmQyd1V5RTlKUGNLWkdSemN0bFh5SG5DM1pTNUNSNnZQOG9QaTd4T09zaHNnUEQ0UUtCSGIzc1F0LUdZZk9hTl9NNTc1WkZUWnpYeGJrUkVQbkl4clFvSk1FSmNneE95VE1LRnVCdHh5RzFvdXRkeFZDUU1jUUJzaWo2QjFocVpXMEFzOTdTcXloRHhmUE52dkczRE9jeXpKSnFsek9md1BhMFM3bzM1MGRPY015V0RxNkVLbU0wem1LeVNVcUpTQnhGeHpvNFpvRUpKQnRvVktLdTRGYnJDTUhhSmFNc2w2YTljQTVwLWt1MDBHQmIwcHdhOURfRTRzVVRDZDl2R254eU1HT3hpWTYyQVNwMGoxaUgwTEkzRXA1OXZDQU5HeDMxdXlNRWtMY1dRQXZVSXpHUDVudTRCZHJFdHVXTVJvQmV0ZUtfeDJ1ZkFpVElkTUZPOWc2eVNPRUJCOG5FOUZkaWxZUjltWmQ5VjF0RDRCY0lndV84alBQeVFIbnpsRUpqVG1CdW9kbVdRN0w?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "慧洋前11月EPS 衝破11元 地緣政治助攻明年續看旺",
-            "summary": "",
-            "source": "自由財經",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsVlV2UUM2bEk2TS03ajgxZlhEWFpfSmRGYXZyczZMem81MDZkcWpYdW9PUk40OWpWb3NKWkVvbElEYnkyWkd3Y1VYOG9TZXBUeGdzTjNPV3RRWkktS2xF0gFkQVVfeXFMTXJTNmpobWZIb2Ytc041N2NadDJnVGlUT2lYX3ZyV2ktZUNkUVFWRkpVY3pRRVlCeWhqSkNJdmY3UjhVQ2E3WjFqTXJDMjZMMFNPQVVrVWJjbkJfZldzdkNlOFo1bw?oc=5",
-            "date": "2026-12-03"
+            "source": "中視全球資訊網",
+            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZGY3SzJLbVo3R0Jic2NIX2pGa1VES0NqcjVLTWwtd3Vqb0kyWmVaMHlZQUcwYklCdjFwWVBSeVNNNkhxMjBhTDI1VWZyZFJfd2c1enNxaS1IVjVNbURZakdDMjVHWWRiZF94QzlKX3NnQTVuQUpheXVMNUM5S0V6cUJkX3pweC1qbzF5anVfZkVnekFHM3lwTjZfaVlPaEpUQWpNV0QyTTJjSW1LN0RkQlJXc1AtRS1mcXhqU1BleVVJakh0WEk4V1dlZFNXQWszS3V0YWZRU3Nud0N6V2VGbV9DVGFSdWFUUkdFQU90QnJFZlpFWHBsVHhHTUFpMUMzMHN0T29HWkhrMGl4MUNBc1dOVGJRUFJDZjhzbGprZFFVTk9JR3JqeDgzZGtFWWJFMkdFUG1nNlpRWFRNWXg1ZnY3SXZpYkU5eS0ydGtwQmNuYzUtQmVzYUxKcnk?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
+          {
+            "title": "The nation’s cartoonists on the week in politics",
+            "summary": "",
+            "source": "Politico",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWZQaTlFSTJDZXFCTnB4LWNENWp5WGhFUDBkVkRlLUdsQVdGOG5NZUxhbmdyWnJRQXVlVGZqSnpaZWFmX2g4aV9xZjR5ZmcxaEhFbTRJN2FqSWxGaDM1WFZySTB3Z1B3eWN2NWcyZXVtZ3htTEtXN3hOcHQ0b2piWl9yUzNxQ0tGYXR2WVlPZWlJVEhLM1RqcXl6SXRvNTVUSmc?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Money, Power, Politics with Stephanie Ruhle",
+            "summary": "",
+            "source": "MS NOW",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PTE5GQ25yZVVTRy1EenM3M2JidnlkNlNXSmllUFQwUFhMZG5zYWlGS2ltcU9kSHFrRk9YMlpHT0xpUzhJRmxUQzVQN3NXVU9O?oc=5",
+            "date": "2026-12-04"
+          },
           {
             "title": "Politics",
             "summary": "",
@@ -267,39 +281,25 @@
             "date": "2026-12-03"
           },
           {
-            "title": "What Was Climate Politics?",
+            "title": "Key Democrats warn Trump, top administration officials against witness tampering",
             "summary": "",
-            "source": "Phenomenal World",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LThKMXFrM2tmNTdkN2ltZkF5NlJKa1NVU1ltZWJmT0JQZmU5SDBQQ1ZvczVzV0dRcTkzOWhLU1hjdUlYNFM1RElJb3FxRjF0cFhHYm1mN3owa3dRVzFlQThvbnRadHJZN2YydllObjE?oc=5",
-            "date": "2026-12-03"
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM1o0bTlvMDAxYm85RkNpVzNaaXNlQ3Boam1DQjZxLWp0T2h2MlNyYUJJd3M1M3NWVnl1UGw4QWtwOFBuVmNodk9BTnphdG94UXZ0SlJscU9LSmw2OUpZd0NlOFQxbUlQNjhaRm1GSVNzbjF0c2E0b0p5RlNjMWNNX0ZEMDEyMW8?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "High voter turnout, dissatisfaction with politics drive 'blue wave' in Iowa",
+            "title": "Sunburn — The morning read of what’s hot in Florida politics — 12.4.26",
             "summary": "",
-            "source": "Iowa Public Radio",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTzEzN3FMUktlSkNwYk5fUWxFcmVGcWNTdlBYY0djeGg1TTA1YXpUdHRybk5laUpZZ1ZKcFZhU3Y0cWdvd2ZMTFNGMUhTMFNUaDBjdnZ4blA4X0U0el9neXU0NV9XcEZ3Z3p5REpiQmhnSE5ndjNScUJ4SEV0djVQbDZsV2F6STEzXzBpbDBROVJaYklraUVuOUVmM1EtLWJkbkhxSTlLTU5DZnJoZnFjTm90WnRXVzRhWjkxdWphUENSTGFsVUVHUUd3?oc=5",
-            "date": "2026-12-03"
+            "source": "Florida Politics",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1FPc2Y0T0MtZW9GNTVaaThtNlVRSkxGVlN1VXo5dHZRT3hpWnk3d1ItSWVYREZ5MWdOS3dHRDhHRU9oZlVmLUZsZ21ZU1pzZDlFZm9wcUdoQWNRcVM1dEhWcTh6VzNSWnVsNGg1d1ktRXVqel9LUkNVNkZLOUJ1c2lfYWo2VVRLQ29RUFZTSTh6LUMxSjJIaFR4amVLQjRGNWxwNHUzaDhwbEF6TjJF?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Money, Power, Politics with Stephanie Ruhle",
+            "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
             "summary": "",
-            "source": "MS NOW",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PTE5GQ25yZVVTRy1EenM3M2JidnlkNlNXSmllUFQwUFhMZG5zYWlGS2ltcU9kSHFrRk9YMlpHT0xpUzhJRmxUQzVQN3NXVU9O?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Adolph Reed on the Class Politics of Black Leadership",
-            "summary": "",
-            "source": "Jacobin",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhUTZFd2NEMjFOOVlVc0ZNZE81UE52WXVzV0ZZUy1GNFZPLWNoWnhNUmJPMGZsR281c3h1SEN6dkozSElMRzY3S1I1a2NaWUYxUktGOHl6OXlnamkyWUlMSnFhY19tY3dhalVOa1djUGJFYXZWZmh6Xw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Closing Pay-to-Play Loopholes: Strengthening the Ban on Federal Contractor Political Spending",
-            "summary": "",
-            "source": "Brennan Center for Justice",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONmQ5WDRoMnh0T3FwbUFNalFGcC05alNNR3dVQ011c3ZTdUhNNU5GY25HU0ZsNEVIWmpyV3BkNTFEczg3Q3E3NUEydkdQZy05SU9KQmtPZnB1LXFXUEtNbEFjb0JDckdwSUgyUEJDTFRscHRkWUNMSF9yaXJyd3MxQ1pHMnl5UzBlbVBVT3N2ZTctQ1VCdVlZN1J4ZVBubEp3YXdPQ01jc1ZoYWxQOEdMSGhGa3UzbTJJUkFrZEZpQk5VcVNzTG9vSA?oc=5",
-            "date": "2026-12-03"
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
+            "date": "2026-12-04"
           },
           {
             "title": "The Politics Hour: Montgomery County Executive Marc Elrich’s legacy and D.C. Council’s marathon legislative meeting",
@@ -309,69 +309,69 @@
             "date": "2026-12-03"
           },
           {
-            "title": "Sheila Otieno publishes chapter in New Routledge volume on African political theology",
+            "title": "Com­mission rec­om­mends to Congress, President Trump the creation of national Asian Pacific American museum",
             "summary": "",
-            "source": "Elon University",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR3JzSzZGdEJhNG1jZXRJTHJwQU9kOGVpN09Kd2FNWDZGelRYVzR6VWVaVk5UaExTWHNPWEhxMTVVeEs1cDZETlRoalFwTDJvTXBnWDFvazZsNTdmTDI1eC1UQ1BURXNPNVdrWGRMS0FDVFFGVnJGclAyc1RVRzhYOURkUE1wWEtmeDlPb3ZtXzJSSEVEZUhEdGtRS3p6dkNmR0dOdkZJekU3M0VtVEpLS1o0WW8zSFZ6ZzR5dlR3X1g5bUk?oc=5",
-            "date": "2026-12-03"
+            "source": "Spectrum News",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTl9LNzJiZUdrWmk0UTExVWVMSlFkMUE5UkVxeEVBd2E5bkhkQ0d2YnIyMVljUHhuM1A1THNRREJTQXc5bC1xUUs0SEktbEs1TTJNU09XNDBRaXR5NWlfaTFxVll6ZXQza1VHMVhRUmF4OXNsTWxOZWpBM1V3TWRJendwVDBnanFrd1RZM05lRGFKUVVxajZDUmo1WFpPdFlzSVRwOElJLWg2VXJnYWNPdTJxZ1doQ2dha1lveEFoLVRxNXpqSWxHZW5DdzE?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "ja": [
           {
-            "title": "「非常戒厳」で韓国はどう変わったのか…政治学の専門家がひもとく、与野党の対立と国民感情",
+            "title": "関文科大臣 就任当日も政治資金パーティー明らかに 4月以降も4回 官僚出席なし",
             "summary": "",
-            "source": "東京新聞",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5veTJjdEYwNkV0Y3dtZDZORWdWSjlLelBFUG9yYmZPLVlDbVhmczZlSjBOeXFxTUU4WTBpVjFJbS1VRDlhUFpfcHhKdjgzdjdKLXBj?oc=5",
-            "date": "2026-12-03"
+            "source": "名古屋テレビ",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80ZDJBSlhpRFdnd0I2NGRXR0ZLN3JjampCOF8ycnh2aVRDYTlOWWlSZlluYnhBUDY5bzRmNzdpT24xNlhZdnNKQ1VtQmdoRkM1c0E?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "「政治とカネ」が審議にも影響 関文科大臣の政治資金パーティー問題に続き井林国交大臣にも追及が 来週会期末の終盤国会で与野党の調整も難航【news23】",
+            "title": "第4回「山口政治塾」開講",
             "summary": "",
-            "source": "TBS NEWS DIG",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CTi1nX0tfZ2tRUlE0MFVNUUU4WEZuTWpoUUd0SDE1aFIxeFdMVzl3S2tIdjZubFZGbms2cWZ1NU1yWTFuOWNEYW5OeDQ2ZEhjVWNRRGgtRQ?oc=5",
-            "date": "2026-12-03"
+            "source": "自由民主党",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Kd1ZDR0l4Y19pTU5SQXpfR3NJMHNxa01nYTZjQVAzY2g1MjlLVzI1THdBVDVEcnpfS0xfczRCanBjVnlwOHBwZkx2UGJqWWplTjBGZE5wVkNRcElLMGpQSW1aN3FMWmFFX0w4WmN3MA?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "福岡県、知事対象の政治倫理条例制定へ 「都道府県初」信頼回復狙う",
+            "title": "各党党首の去年の政治資金収入 高市首相が最多 | NHKニュース | 政治とカネ",
+            "summary": "",
+            "source": "NHKニュース",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaEh4QXpwc3BraVFiQmlvWW9HR05YYnBZc09wb0t0dEJXR1hxUENlNjdDeVJxUU5YU3FFSXp5WVpyZmNXdnZfRWZLMlRSOVZfQ3N0UjNGdnNKZ3dRUVRv?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "塀を越え守った民主主義 深まる韓国政治の二重の亀裂、非常戒厳2年",
             "summary": "",
             "source": "朝日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iR3JTbnY2eDJVLTF0REVfUTRNdlMwcFZITE5uOEFQOXFSZG1pOWhUYVhsYXhLdkZmbTVaeklSbDdpVDBsRGhoWG5IWlNaaTFlc3V2QkRpQ2gtYlVMRk1nOWNiM0IxUTA?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjODBnV2V0WmtQRTlsMk1rUkpiQ2ppeWhrZHU4ZXFZa3dmeUhQVkFoUTdZSHdjR3k4Y016Q1FPOEtHSzhmcEpVRjJsalBiWWt5Y1dUUEt2dGZkRUE1TmYzamZWOUowTWc?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "政治ジャーナリスト青山氏招きセミナー・・県町村会｜くま経 フォトレポート",
-            "summary": "",
-            "source": "くまもと経済",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMkFsUW1BT213Zjh5ZGJac3ZJY3dtRF9fU3Vnd2JYLS1LeUtpZ0dhMjNUMHZfOHl4Nkdia25XamdVYVhUNjRnbXU3Mk9oYjNmbEtrcVRYVElPckVxeWI0S3dBWDVvdUswN2ZmamFrdm41SFhGWmRGTjJTTzZma0RwajdJa2E5Z1Q4Sk9DU0hvMkh3SEVlVGpWVTJUM1FCSVFNXzBoNzN1TTd4Z1pq?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "労組系政治団体 議員会館で政治資金パーティー",
-            "summary": "",
-            "source": "ABEMA",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WY3JtTlpVWnlHMm1DNWF4YnliNzRHOHNNd3FwTHNJUTJXRExpOFBjclZlWDMwbUc5d0RiRU1ranF2WTdxeHJSSkkzemtoZllzN2hTWHNQcDVMSDg?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "世界が注目。メキシコのシェインバウム大統領の政治姿勢と外交術",
-            "summary": "",
-            "source": "文化放送",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QYkxHdnhMelhxQ3haeHJDOVl0TF9NTGlxUDZhbWRGbGJFOE5vLWtMMzZFYkpGTXhfYTFSV2d2djJEaGdwM2JyQzJHenpoanJMQVk4Y2pn?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "トランプ氏、ノーベル賞委員長再任見送りは「政治的支配の証左」（ロイター）",
-            "summary": "",
-            "source": "Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0ak9QdUF0eUlyX2ZIUUQ3OTF2YkNhR3Vpc1VYRlh2SEc3WGFSTEctRVhrT2NPMWc5SVJ1emhlYVZpNVRpRlJpVjFweU5PVnlCNVNueDBldmJ4TUlFRzBUS28yaVBUMG5ndlQzRDA0eDdZSm1EQzRmdVlFT3kwOE0?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "労組系政治団体 議員会館で政治資金パーティー開催",
+            "title": "【更新中】関文科大臣の政治資金パーティー問題 問責決議案否決後の新たな問題公表 「誤りないよう慎重に確認」 “隠ぺい”を否定 与党幹部からも苦言相次ぐ【これまでの経緯】",
             "summary": "",
             "source": "テレ朝NEWS",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MMk8xamVHMlJUbUV6UHdQQ0VIY3ljY3NqWFA5MTAtNEZjRXJ2Wjd4VnJLVlVPQ2pTdFFiZWhRU0lUSXgxcVpKeDZhQUNpdjV1QlZ0RG1uSDQxVW5OOXU2S0VfdmJLNXVhNktSenoxbExGREE?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PNjl0cm5MQi1EdGVwS0tEckdPbmtfZDFIYVdJZlRFbEtaTU5zeDU3WTRWSnI3OUlNbUVJQ2lDSHFYMy0zZ3AtdWVTbkh5dE5BeU54SDliRUxoUWdETk1LY0RHNzlzT1g2dWJkc1NIdzlGUkU?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "横須賀市の上地市長が辞任へ 政治資金問題と体調不良「心身が限界」（朝日新聞）",
+            "summary": "",
+            "source": "Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZeTJNaldSSXIyOTlPZm9GelJmTlRXaVdTV0NHVERYNnQzLTgzS0c2LXdoeUhId01FUWNjVnNWNEdKRERYYkVodVJsODNQNFdjSERzZXFyajBJY1RXUElWS1pBRHF0RFV0c3VIeTNuYk45R3ZELXp5X05JQ011SkE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "全国道路標識・標示業政治連盟にて講演を行いました",
+            "summary": "",
+            "source": "https://kenzaka.jp/",
+            "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9DbC1ERjJjWE5mZTJuSnVNZ0NQczk1a0Z6aFhYTzg3SnhMNnFUMERWeTF5VTQzWE5FMGduUXl3?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "【関文科相政治資金パーティー問題】補助金のやりとり「全くない」と関文科相、民主改革の会・菊田真紀子氏に答弁",
+            "summary": "",
+            "source": "新潟日報",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XVWtIYkpFbHVTUlptSXEyV3hxeHh1Z1BEbndCcE82RGJfaklOUV9VOGRCRXNDcDhMRmFwbTZpZFE1NnQ4dFF0bU9JcldZVUFWWC1CM3ZRdlV0cmpXcFE?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -387,176 +387,176 @@
       "items": {
         "zh": [
           {
-            "title": "2027科技業MA徵才：半導體龍頭、跨國科技公司儲備幹部資格條件與培訓盤點",
-            "summary": "",
-            "source": "104職場力",
-            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45RGF4V0VvYTFHeHF5YTNxc3lEN0NXaVJ6R1FLRWRNU3FNNDRCWWZDU1h0VmRCQjktSUFMMjRnNFA4aF9aZVFr?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "八科技巨頭喊升級加密技術| 全球財經| 全球",
-            "summary": "",
-            "source": "UDN",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55S252YVZOSi10dktvUWhYenlfXzN6dG1VM3hqMEtkc3NUbjUzblFxcXlCWDgxUFp3aS11Rmk3NGgyVG9WV0NiNXNXQkhWNlY3?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "台灣醫療科技展十週年啟動 HXOVA、國家隊聯手輸出全球疾病解方",
-            "summary": "",
-            "source": "GeneOnline",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiUERTazN6M2VaRHNJeXdNbnFyQmhBc0JzOWFkTmtDdFM0WloxemlNRTZ6OUhXSHRHX3NyWFBCeEJIQWhiaEFJRVg3a3lpYjR4T3ltam03N3NZRnloMzNSOGV6dTNqV3FSd1FtSVhhck1vRkR6ZjlsTw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "台灣醫療科技展登場生醫國家隊瞄準全球商機- 日報",
-            "summary": "",
-            "source": "工商時報",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tMFhxNFhXMkpvV2I1dnlvQ1VWRjJpaERQbWhjVWs0alB3RXNJYXZRbHhvMVRHaDdmNkM0WGVGcDBVT2tJTmozSXlXNnhaNUVseTRfNzlPUXF2dmFzZHVr?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "科技如何真正落地？ 南部晶片基地催化產業創新與商機",
-            "summary": "",
-            "source": "DIGITIMES",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT203cW1OajNPVGpqYkw4Z2xVRVFaWGZZamhxMXpFTzJyUHNlSnU1OEVmdTRRdEUxSDlWUjllaUlLTVkwNHZ0b2tVRVBRUzBqVHZxUEJUeVYxWnBrU2pnaHNZMVJjUDVaejVaMU94Z05pcUlhV0VLaGx2UXJfQldYNlNEZ0kycC04Y0tCOWtR?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "八大科技巨頭聯手響應美國政府 呼籲加速移轉後量子加密標準",
-            "summary": "",
-            "source": "鉅亨網",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfX0x0cHJQY2pDU19sSmkxR3ByVjEzdkpCWVRGS1hVeURmN1RxdHoyMVdqQjhSVmI2aTM1YlB0aVB3Zm5lb21DMkMxeDROUnc?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "誠雲科技「WinNexus主權AI平台」巡迴展圓滿落幕 正式上架SIPA拓海外商機",
-            "summary": "",
-            "source": "iThome",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UTUI4TGdxcXZsRmRoZEFYal9nNjJNUF9UNDNvbHZ3MV9mZnBNc0RndFFTNnNhOFNXeFZ6eVdwOTAxOUJzOW9qdnRTdw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "輔導會串聯新竹科技產業資源 軍民專長轉銜平台明年元旦啟用",
+            "title": "國軍參與台灣醫療科技展 展現智慧醫療成果",
             "summary": "",
             "source": "軍事新聞通訊社",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3VoLUxveFhCdklXbmtqY1R3UDhaYlVVbDRpQ0lWMmNZWXllYWo4ZXpDdzdzRHZuQ0tnZVFqRjlvYl81clFxaHVaSDhobFVBVXEtcS1aeTF6bEJaQTNDbnBxUkVtYV80a3hCMWtHRHptY1F4ZDBvMzYwcjdyWnZpaHlxUi0xTFU?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODVBSlFmYUlPVHFNVHQ3QTRsa3JyUldqRDdad3F1U0F0eHZaMFJ6bkJCWFU2Qk54RDd3b0prX3BuT3NiMldBQVdmVS1feG5sMk14dHRnUlY4bnFlM0NwX1hyTXNlbHBfVS1ldWJYN1hUeVhLRXBEVnZTaDFmYzlOaE84VTk4aVk?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "從AI備課教學到數位安全，探索教育科技新趨勢",
+            "summary": "",
+            "source": "PeoPo 公民新聞",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zOE93cDJ4TUE2VGdEUGozM1lJcTFCRlV3ZXRSYzFVTXZVeE5SVTQwT0dSd1NNWHJZWGE2bTVUR2FNUmZNRjhmQw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "金融科技新創加速打開智慧財富管理大門",
+            "summary": "",
+            "source": "CIO Taiwan",
+            "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TbDlsZVJPeHNjOTdrNHhFdmRKRkhEM3FCRTd1Z0hhemRyRXREVFN5QnBsRTY5dW9sRE1YdVpqQXNPN3Qy?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "長電科技發布光電整合封裝平台，已有產品小量生產",
+            "summary": "",
+            "source": "台視全球資訊網",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVZ4bzVVQ2QzVnRyVndwOUFucV9sUVZUUHlTdVhoTUVRdFp1alozTFQ2RENJMlpOMGQ3V3AwOGE2Rk82cWlaZEVuOXk4U0dWWFFCYWlJRlZQMmlNYzhaQTVVVndLOHJ3a01WbzRqYTN6eUVTSnlFemM0cF9FQzVJS2YxSDZ2Slc5Um5nNlU2WVM1dw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "科技賦能立體救災！中市特搜空拍隊展現即時空地協作能力",
+            "summary": "",
+            "source": "臺中市政府全球資訊網",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxaml6TkE0SlA5OTVmV0Uxd0Foa0N4VU10TWNzYUR0ckNWa3VZQV9iUXA4OG5Td0ZfM05Ma3JBU3VlY0NMMFRYMTdRSnU5NmdyWVE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "「2026台灣醫療科技展-農業健康館」 農醫合作引領健康未來",
+            "summary": "",
+            "source": "農業知識入口網",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUVrSnkzZm9qWTYtNkhwUDZuTXhoMlZZYTFBMVZ2NkFqVmxTRmdXNzBvUWJuYXFHdEkxVndIOFU1Rk8xXy1Qdlluc3pMVzdpM2FmN2hlWDNYRG92cnhGZFo0VTlNTjd0RlJ0bGtGaEZIc1NQdnlBbTVQdTQ0VEJ2bS1jaWlpZkE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "國芯科技：股價異動主要系抗量子密碼相關媒體報道引發關注，相關芯片產品收入佔比不足1%",
+            "summary": "",
+            "source": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2bVdtS19oSFhwbzBlOFMyaDc4SUJybEFBYjNlTVRodVBUNE4yNEJrNDlfRHRySDA2VlZyTnd3WlR5bGM1c3lCZm02XzRmeGk4R2l2cHRMMWszVXhyTTB2US1veHBxcjlMUHc?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "〈醫療科技展〉仁寶醫療版圖逐步走向落地 明年多家子公司開花結果貢獻獲利",
+            "summary": "",
+            "source": "鉅亨網",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KejdUbzcyeWl0Mm5IZmpOUGJmS1l2X0Z0ajZRWVNLaC1FNjItSnE5Mk9RUkRnYzBMM2NiT1BkWGQwTTNrZ2JNcEYwb2ZQTkE?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
           {
-            "title": "USC Viterbi Launches Master’s in Semiconductor Science and Technology",
+            "title": "India's JSW launches own-brand car leveraging Chinese technology",
+            "summary": "",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Pardee Center launches AI Governance & Data Initiative with Discussion on Technology, Competition, and Public Trust",
+            "summary": "",
+            "source": "Boston University",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTJFMWhSNTJVLTV6dWI4MmV6VFpaVVZaYWlwSGI1SHR4dE9iakl1Sl9mV2QybFNPSVJzSVQxVWxDaVQyZG1nckhPUHhjb3RZWGtETXdLVUMyTUVwWWt4M1lXZGJKa2xRa2hNellINGF4bWVwR05HNmw4X2NWZG91dk1kNEo1WlRPUHIwUjJ1MWZ6VGROZkRDSGN1RGVrSGJYa09qb0RzcExpNHZhRVF6THUwWHNhU2xrU3VxR1phTTVGcS1JUjBkRVVGSFFkeDUxMWlNdEVlcTVQRXdsdnVkMFRNbDdwbjZNc3c4?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Kioxia Develops High-Accuracy, Interpretable Visual AI Technology | KIOXIA - Japan (English)",
+            "summary": "",
+            "source": "KIOXIA Corporation",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMUXpEZkZnWHkwaWszR3Q1RUdDYzlnVlNxVEFTZFFIdWpIQ3BSSExOQjdaQjlDa3E0Z3QtT2NySjlVaHctYWp4Z3lWclhubjJFdTR6eDdaMXFPYkY5NlE1bGhrYVlXNDhYMzBLWg?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Sony UAB-C200 USB DAC Puts Walkman Technology in Your Pocket for $45",
+            "summary": "",
+            "source": "eCoustics",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XNGZ5bVlkdVRVRmwwVFh0V3lpSlF1SVo2d0txQTF0SFMzOE84OElUTEdaeEc0WWlPeXFMUXVKM1BNQUs4V2dHSE5IcjJua3pFMFN3RHlaM2xIQ0oxYkZRZGlZVGU5MmVJ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Microsoft’s outage is a reminder to be prepared: Manage technology concentration and strengthen resilience",
+            "summary": "",
+            "source": "Lockton",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZXQxUDhPWEZlNVNPYmFoeDFWRnBfTE44b2UwdE5IY3pkR214d214S2NnalBnZ2loakpCZUl6SDRfVlBNbVJ2Q1pPeGFIWERRRkxnSXkwUFBpQXByYzhIVEItMEUxR3NXaFN6bWh1dUE2Y0pLd0EwUFBWVHZDLXlLS01rSXAtS1NVckV1UUM1cWU5NmZnZ1RRaXQwM3VRXzBzUlNuZko0NjJYeFhuNGRkZW10NUttWURranZsWUtpUGFXeDV2ZGNSUU9oaXpqeWpJQTBnYTVjMFpFU0NXNHE5cXI4N3NycGhv?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "New chip and quantum technology hub | VTT News",
+            "summary": "",
+            "source": "www.vttresearch.com",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVE1XbVdCRFBNUEhfSmlZS3pRS1U0ZlQ5Y2dKc182S210VXlsSVNCbGQyMC05UGJFbFNjMmlFVzJMTU4zSVFueFY5NkFDbTZqR0tTdjR0c0pSVmtGSm15TkpSR2M5cjVZcHVmUkFuTWI0RzY3S2xCYWpSMFBBdWFld3hWTzBxbEtnc3VQbEdndGZtUmxiVEhxQ2xwdGs5OHFEamxOTlFqM1g3UUhWbFJHcnBROU40Y0JuVkpjWUFGZ3JxMURaRHc?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "USC Launches Master’s in Semiconductor Science and Technology",
             "summary": "",
             "source": "USC Viterbi School of Engineering",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTGJLQlB3ajNhbDVYX1dqaFR2MVhMY2JiNlQyY0tGWG5GWHN5dWE1bDhpRjVTOXg4Nm1JVl9fcWhDTUx4c2hwaEdSZ01Lcmw0Vjd0T3lfcUJjNmhpS2NlVC1JdXh0Z29KOExRSzBPS1NUQTl1eVpOc196N2lhcUZfOEpyRE1XMGZfcVJlclFEbzE2Rk9oUy00Qkw5VFlZclI3R2JWendlOXctV1c0b0VudmVR?oc=5",
             "date": "2026-12-03"
           },
           {
-            "title": "Lynchburg Public Library’s Downtown Branch Closed December 9 for Technology Upgrades",
+            "title": "Financial Focus: From Yield Monitors to AI: How Technology Is Changing Agriculture",
             "summary": "",
-            "source": "City of Lynchburg, VA (.gov)",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UcDNaOThnaUZIcmhuTnlrOWtxQWZ6bElwM1hDQncybm5yXzJJVEgwUTVMRXZiZDlTY2xaYldseTduTzNSRmVLN2ZIOG00OG5YZEJ4U0RXbjVmNC1VM3NjRmkyYw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Round Rock Police Department discontinues use of Flock Safety technology",
-            "summary": "",
-            "source": "City of Round Rock (.gov)",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUtuNlFVZFNnckFiZV9ReHJzUlphdzhidURwSG5JbllQWDlqbnFpU0JxMHk4TXc3THhfVjlQNnVzSHpJRml3S002bW9yMkNYNkpCMWZiS2ZoUzk5LTZIWlRBY0tvRUlkNEh4RFN4NDNrMjF5RmlBUllGa1h5MW4tTEZHakVsSFRCdWQxRTJmbnBoZVc5ZVRpYUNxb2F2N25QeHBGai1qaHJOUXNJa2c?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Introducing Technology for Community Good",
-            "summary": "",
-            "source": "Institute for Local Self-Reliance",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2JIU3BiOGhLMlUweXlzQnN2VnBYR2w5TWpUemNiNTF2Wl9aSzFXNFZvUXhZbUlqWmxGNWFsMFJaN25ScTF6eGxpM2t3cUhtQlNFUVhZdk45aktxd0lya3NvaTI0REh0aXRjMHY5LVhxR2pLcGpGaFg0NGZXRk9RX2NmRUlUUDZSYlk3dHMwZmZFWVk3QW9FaWRRejZkUQ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "India's JSW launches own-brand car leveraging Chinese technology",
-            "summary": "",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "VA wants industry to ‘show, not tell’ in technology buying",
-            "summary": "",
-            "source": "Federal News Network",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDI2VU1nWGVsSTJVRWhoS193alJsRWZQUzNRbF90UlZ6dkg3THF0eklyZldIRGthTmFHSHdXRy1fYjdzc2VZRHFOVUx5QWRpNzhwTjhIOGMxSGMzQVNOX1E2N2lUZ3dDU2xLNnNBWm5OU3FZZTJIeVd1YnFFeTZ2Qlc1UEJpejdlRmxDSy1LZHlvd3J4TGZnQ2VWNEhvLWtMV2o1Y0k2b1c5cnBHTkJEMDVn?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-            "summary": "",
-            "source": "Military Times",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMW1BSkFuZjZqWnlWTWVhYjVBLWlLaHVRZ2Y5YWxsZGdyZDBiMlo4R0xMNUpuaVE0Zi1DM2tVRHJvRXRjSnZCVm4ybTI5REdILURibzBBLURVdzlMMERaLXdFTFZCN0JzaTR2aTh3bTRiYzlLU2ZyYkQ0QXM1TVFoSWVic1U2WkpYdlhVUXhiOEZoSjlrdWx5aWVwNE1XSzRaUTdsdjU2cHFKZHQ5cE9wZDZfeTlub2Y3cUxKQ3BuUkZrTktOVFQ5Z3Z0amNaM1dvN0pGTlZCZzE?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Inside Tennessee’s plan to rethink how state government uses technology",
-            "summary": "",
-            "source": "StateScoop",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1djbFJMRU9YUDBlV0Vvc1VuTWg2X3phZV9LeWdwbGVMRGU0TVhiaFVSbWlTbURxOVBfNi1YOWhPSjVOa0IyeEQ0QVpFalc5cUk4RGVsXzlCdExuQU5hNjVINGs1Rkhvc0h1MERUSTE0VFR3aDhxSjJGY3czQ212c2dCTmdaZzZ0U2JqVkVCTENPaVlKVXBsbllOME9MUC0tOGc?oc=5",
-            "date": "2026-12-03"
+            "source": "TheLandOnline",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWUpLWnZiVjVZTHFBMmExc3RoaGFtZ28ySGRxUGg2RjZWYzJxaFJ0SlZjTnJpNTRPZ0JMUlFuQ2VDY1ExTWhwc3dnU0h0TXo5YnRsVFpwRWFiU3Z3OEVVaG01VHVIck9YTHBLcnBoTThVUWhKQ1dwcUxJZjNOOERQVzFGdjliQnFpVGVhZEVvaVFyNWJkVUstaDJzU0tIQmlGNlYtZlVjLTN6MERmeVhObG1uQ1FCNm1zc3VpQ3F4SndRaEhYTk1YN1l0cHh3MkhuX1ZaM2ZoeGZ5M2c2WDg2MnlJYmdQOV9YUzhGSzlibUlsS1paXzdvdg?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "ja": [
           {
-            "title": "楽天・米国テクノロジー株式集中投資インデックス・ファンド【9I311269】：基準価格・投資信託情報",
+            "title": "ニッセイ 新興国テクノロジー関連株式ファンド(予想分配金提示型)【29316214】：基準価格・投資信託情報",
             "summary": "",
             "source": "Yahoo!ファイナンス",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqUlZLTXJ4MUNUd1owaUs2ZVBLbWlPbHpiRFVPcDNpdWZZXzNZeGl3LTJLOGJXOGc0ZWxyYkE1VUdzYXlxMnUzNkJzZ2tUMkRpa0E1eg?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PeFFnRUQtV1d3bkMwNTBwbVRpVGFQamU2ZWpaeEFCaVljSUgxcERHUU5fNGFvbktEbS03NEwzNVlMRlBoN0Z1Wk9MR1F6NVlQOXowQw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "バスケ観戦をテクノロジーでもっと面白く！ B.LEAGUEとソフトバンクが共に歩んだ10年の軌跡",
+            "title": "PlayStation Link™ワイヤレステクノロジーがさらに多くのゲーム周辺機器へ拡大",
             "summary": "",
-            "source": "ソフトバンク",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80ZDByb1JqenB1V0prbXJadmdUNDIxcVdBc2V2LVZJNU0wSjA5WWJLb1lyN1NWbDhNSVlLWDg1RERjZnhacF84Y3gzZlUzYzdwNVlpNUVyaVNQeEEx?oc=5",
-            "date": "2026-12-03"
+            "source": "PlayStation.Blog 日本語",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTkzLW0zQnN6R0VlanBOdzVKczJHNm5HejVoR2R5cU45LWxmQ0huVHJSSWpvQ0RfUEpsQWRyb2Z4RDJEQlI5VXN3MnRUcktXLTdrb0trVTcwdHlZaUlqZGFPVWJKQnlHblZzM1ZDc3VILVVva3kzWXZCR0w5U0xBMm95RXVId3BMNW1FcEJuTWtWSVB6N0hIQm5EQkxwcDVG?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "2027年のテクノロジートレンドを先取り 医療・AIなど、専門家約50人が厳選した100の先端技術",
+            "title": "分子プレカーサー法による成膜技術を「国際ナノテクノロジー総合展・技術会議」に出展",
             "summary": "",
-            "source": "ウーマンズラボ",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TNGY5NWNCa2szN1RXZFdPajR1R2Q2dVdIbWJmOEU3em5acDJrOVRYeUlGYVU5M2J1MVZaRjZvOVpfN2REMGx6Ylc3RFQ5c2dt?oc=5",
-            "date": "2026-12-03"
+            "source": "工学院大学",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Lc1J3eS01QWZGS05FMHF5WC1ZU25EQVBXalBwUVNHUHo5UmJpZDdhaG1QYXZrcXAxWENYelhWVm03WWxNN0o3VnF2XzFiblpka1BQdlIyRDdST1pV?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ゴールドマン・サックス、米マイクロン・テクノロジーを「買い」に格上げ－35％下落は戦術的な買い場と指摘",
+            "title": "金融サービス業界におけるより安全に向けたテクノロジーの変化",
             "summary": "",
-            "source": "BigGo ファイナンス",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pT1hXa1JoOEdKQnVWM2lZSHBiZVNkUlJzVWxmc2pTZG9yS29MdmFiYXNTN0J3emltTXU4Z1dBdVA4aVBqRklIZVV2ZzdJTlpiMGMyYzdiZmNLRHZKZlJycVZvTlNEblhhRld6M2ljRVJpYUFq?oc=5",
-            "date": "2026-12-03"
+            "source": "IBM",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnYxUG1XX3huRUljaG5sd2N1U2JzVmlrUFVuUVJHV09ITjE4RUdEelc5OUktYkRBOC1zcl9kTG1MdlgtTEpUcFpZWURqVWQ1d2wzbVI5ZjZDX096TjZMRExabnN5Z3JYS1J6SjV2RWRLMFJVZEU5OEktVHBDZzVvbDBsaHdsWEdTVjZObVRzT1F3VjU3ZkgzN3RVX0txemVL?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "BMW「iX3」、日本カー・オブ・ザ・イヤー史上初インポート、デザイン、テクノロジーの3冠獲得",
+            "title": "【荒波の先に見る大学像 9】大学定員が増えると進学率高まる？ 学習院大学教授 麦山亮太さん",
             "summary": "",
-            "source": "Car Watch",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sNWU0blpVUWRFdGdabjdZQVF0ZjBPLVlvWFRMUld2YXFwZk16VXZuVUdrd1dwOGF0Q3g5eTVDWURjb1ZFdm0yd0pIX183OGdJUE1kNHNEQU5faDFVbWg1cjdla2Y?oc=5",
-            "date": "2026-12-03"
+            "source": "Science Portal",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJYVBFNEYycHZuUzk1VGIyd2xtMW5UNzRDVWZGLU5mMWhHVkp2Sk0yaFlUSm1CMlMyd25FalNXaUxsT0hyRDBEOTJmZEctT2lma1ZjdWZXTnE5UllSbkl4VGVIcw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ネクスト・テクノロジー、800ビットコインを追加売却 保有4534BTCに",
+            "title": "テクノロジー大手、セキュリティー強化を緊急呼びかけ　AIが暗号技術を脅かす恐れめぐり",
             "summary": "",
-            "source": "CoinPost",
-            "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VbHJQeHNneklGS2o2bmx1WDVzdWM2Mkh6OXpDc0pweDBWOEkxYmxzWG9RNkNRQ0hYa2x0MWNzcmtMY3c?oc=5",
-            "date": "2026-12-03"
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfVW5YbUNsSUs2bmZxc2ZUaWdQcmtQUWNMSmFLdFpZcDBsZWZqZGpWdmdEb1dIN2hVWERhZ0lqeEdiWFYwN0tqTkMyS1FMZ1dLbHdoSUJTb0F5ZnZNU2VUUTV3MTBTQdIBZkFVX3lxTFBfVW5YbUNsSUs2bmZxc2ZUaWdQcmtQUWNMSmFLdFpZcDBsZWZqZGpWdmdEb1dIN2hVWERhZ0lqeEdiWFYwN0tqTkMyS1FMZ1dLbHdoSUJTb0F5ZnZNU2VUUTV3MTBTQQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "マイクロンテクノロジー、AI需要でメモリ不足が2028年まで深刻化と予測",
+            "title": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用",
             "summary": "",
-            "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfbnF1WXB5bVkzSm1qVU5zRVhOcGJ5TkhlQl9HLXlMR1J5R3Voaks1VG8zbHpHeTY3OFVZeHpzMkxlV0czdFluQ2VQeTdMc3JjdmV1Q2tLa00yY1lKRGZMY184cjA1eHhhV3lCSDhpZ2s?oc=5",
-            "date": "2026-12-03"
+            "source": "ZDNET Japan",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYWQ0bGFmY1FLZkdaLUx3djJaRUNMOV9qdU1PeTZXaUZuckR0Q09NX0cwc0tGc3B1OHR6LURSUjV1Z2UwNGdCdHJpODZuQ2tXbWIw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "岡山の新興ウィンゴーテクノロジー、次世代リチウムイオン電池向け水溶性接着剤 有機溶剤使わず環境配慮",
+            "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ WAFの設定漏れを突かれSQLインジェクションで侵入",
             "summary": "",
-            "source": "日本経済新聞",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qdW9jdG9Cc3VyampVUHh4NkVFZFREWWlENmtpb0JDZlZSLTZlcWgyVlU2MTlhelEzWGsycTFnZm1TdnF6YnhxMkczUVpoam1PY3c3anR6U3QtVDc4VUpGZFE5bDFtNDluVm9nNg?oc=5",
-            "date": "2026-12-03"
+            "source": "テクノエッジ TechnoEdge",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4dEJQREkxSHNzcFVHTFpBeTVLd3FJVG5tTkNYR19BcUwtVnpBYVd2NDF3RWNxOUp5Mmh3NnJ2c0FxTnVyZ2FJWDBGVHMyMFJqUDE1YXRDbmJJTmpmT2h6WV85MnRKM1E?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -572,6 +572,27 @@
       "items": {
         "zh": [
           {
+            "title": "權值股撐不住台股遇千點殺盤摔下4萬1！台達電衝高後翻黑、資安股亮起一排紅燈｜Yahoo財經掃描",
+            "summary": "",
+            "source": "Yahoo股市",
+            "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQOHNqbk1paW1HWjV4TTJZejk2enU0Sld3RXRBbUtZZ2RTMnBJN2dULURFWDlvQkprS3NzOUJXcHNfQ0JjRllMQi1KMmpucmpNa042bnNzNjZWdVk5NS00bFNxa1NoU3VaZDZlNmQxeGdwYlFTRnBEZHZQb3RpWjF5Yk5nZG44NWdNeUxjeGtIY25SRjVMS3F1MWVIR1BRZzJuUWFCMk0zVVJPTmpzY1hOZHlGOEk3OEZMT3poVExQTDJwWjN6eFhydTBzMlQzelhha1pzMjB5YjhLMjlibTNHRXRmUzZNODRza3AxdFRpandEUXlsUjBDTm9BVFlOUEdEWGtNSmlyNWQ5aFBrMzVaRWFpY0ZpRVU4YmtHeW9namE3aWVua0xiZnhwYnhGRUZyUjg4WTlFcFhEOEI2OHdqVUlHUThEN2REcnRUdUxGTDdvLWlzMGlEYWtlRDZzeFk0VExBVEZCNXdmeTFpRlU0ZWhBU1pWbWN6QVV3RDRSWEdwWVdZNU1lNkZGYVRuNFo0MEtPbHhEQ2dLRzkwcU4zelBrYTFqSDdYXzZKWUNrcGdTR2xhbXhzVUJYbThSSV9OcWpmM0NzTW1rakZ6akJrUER2dHRhMGJsSTl0OGc0bFFVcTlNSk1OcHY3Ry1Ldk1MOVZJbnJnM3Etam41R2N3U0VIcTA5cTI1c3RLdFg0cnJONUdKQjFmc2hmcXNhZk43WjM4d19WeHRkY2NSUFFwamJYSm83S2VyYVZIa1hhMS1ab3cx?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！",
+            "summary": "",
+            "source": "StockFeel 股感",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRW9mY3VBYVNzMFRMYUU2aXdzRkF3QmJweEx6SEQ4d1VUbTVTRVhuM3JJZW5sT1A4bC1qcDdRRms1ci1qc181VDFxNnZGWEhUNkh0bVBXX0N3UUFHLWg4Y3dTWktBcVJFeUhBZ0pUTS1xNmNkdThVaHdZTHlBSVpGdGZrOGRXUnBIYmRYNWZ1bFFzYkwxcEYzanpXNkZHNTF6OGFnOEdJQmRxODYzT3IyS3dzRmJTTDN5bFNxX0o3ZHhiSEJ3VmlrSFhUUTZjeTh3OEhtcmRNQQ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "天下財經週報：美國聯準會本週利率決策會議，升息定了？",
+            "summary": "",
+            "source": "天下雜誌",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdzcyR1VHSVItUkZMdW1pN3lRTVdEYkk4OFpmOFcwNWJBLUlJRFZxczdRM3FPOVVPRlUwaGpXVW42SWtWV3l6TkNIaTBIdw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
             "title": "12月4日 五件財經大事搶先看",
             "summary": "",
             "source": "經濟日報",
@@ -579,111 +600,90 @@
             "date": "2026-12-03"
           },
           {
-            "title": "黃仁勳：今後我會比以前更稱職，也會成為美國更好的合作夥伴",
+            "title": "獨家／「沒魏哲家活不下去」三立財經台專訪AWS副總 揭台積電合作內幕",
             "summary": "",
-            "source": "Yahoo股市",
-            "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNald0bFE2RUIwcERSQ290ekR0VzB2MGtJa0Y0Wmhya2VwTWVaeUlmSi01T1pSMFcxM0JsUUpFRkd5MHdBRlBYMXpWV3p1TENxZHRQR2dEYXpZOXJXVDF4d0kxR3ZnbjhvRzkwcFZFRFg0N09neU5oV2EtdFIyNmwteFlRc0lJMzBBVlUwN25HSEY1cnE2OW1nTEthdXBnLUFuR1VIbzNZSjU1eW5EUU1CaEpLSXpIRmlySkdGUm5BZzM4TWNqeFFFVEpnQi1SVHdEYnJBNGlBWVJ4SGthYWdvV1NEMTVMeVZaVm5vTXlQLUVvQjVVdFVOdFV1RHdLSWRpaUFqbWlxMXBfaElpZk1JVnVEcFB4RmdDQzVyQWFqdzQ3S00wVl9NWUpMeDN1ZEZ5MlpYRWZyRWNDS0NqOW9LcTVCanZ4SmFoRDVGeWdVRm80VkYyRTA5UEVndFFNUnpVVHhHMWxWb0lPeHhUWEM0Y3VRTHRmMktzOFE3bU5KQllySU9HSGRmNWZzUTRGNU14eW5mclEzRXowOC1CZVA4ZjBqaExFNFBJSUh3?oc=5",
-            "date": "2026-12-03"
+            "source": "三立新聞",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mdEZ0MXN1OTlEV0xvOE1wbzdTWC01Z2lGZjkyWDNac3o1S1UxM0Q0MG1RUVpHVThmd2d3WURCOGRUMUh0LVBmT2ZxMA?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "3491 昇達科 20261203 法說會 站外",
-            "summary": "",
-            "source": "BigGo 財經",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3JCX2xXWUpFTEEtcjRNYTdld3BKRnlUSXRGRnZyUWFlU1hsOW9HU0JVYlZnYTNwUUlOemlFQnk0VENfZGFyMVAtNDJjSnR3Y05vX01RN2V3cGk5aUhqSmFNTmV2STRFUXBlRkFEckFMRnE3UTEtTnlybDh5NURWSmRGaWo?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "《強勢美股特報》PANW,NXPI等2檔",
-            "summary": "",
-            "source": "台視全球資訊網",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOEpWMEg3MlFYNWtXOVlBYlp5OG1wVDFKNXdxRGV1WmNLRlRmejdtRlJOZGV0MVlMejE3T2dzRy02X25zYUFPY3pGTUNaa1JGTkZ2MEY0UlpBVm9uM2M0RmRiUm5oWGNHbU00bVg0d3pCTTdDZDJhZzQ1VDVIaldJWGlxb2l6dmk2dVhCdDFVM0hUQQ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "【🌏焦點直播 全球財經時事】20261204群益早安",
+            "title": "【🌏焦點直播 全球財經時事】20261207群益早安",
             "summary": "",
             "source": "群益期貨",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYklFbTBKeWdKazlKdEM3Y3ltVXpTT2RKXzczdURiQjZPMHpleTVCRDVzN0docXlmdmp5R0RibWI2S0dWamRvZlhkbXNNM3dpVEJYXzFiLUJONWJBNmNubGZ3UFZTUTF3XzJhUlVVUDVQT3JrSWdaR3FxY0tKWnFndXd0Mkwxc0V5WW8ybXktRQ?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekF4S3pYcWYzNDBfZjVxZFcyTXQxX3BKVERRLWNXd0xQTzZ5Q3ZYSi1ZODhWeTVDWjFiMF8yUEZoUTQxWTBiVG9fUVd2N2RZZFQyQ0o3Zk9XRzJrejRyeU9KY294SGlWRzJtRGRmMmtqdU5uMWZ1S2p0aTJYaDZTVWVoSTEybEhHem1WSHJzMA?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經",
+            "title": "高資產族傳承資產 你該這樣做",
             "summary": "",
-            "source": "中央社 CNA",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc?oc=5",
-            "date": "2026-12-03"
+            "source": "民視財經網",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JaDRrblZRU2ZuR29OY005Vmtpd19QcU1ISkpMNF9DU0YybUV1OHRYM3VTLTQ4QWV4ZWxZQV9KeWRGT1JuelJNNmVqQmpBakhrUVNKYkRiQ2dXZDFSdE4wWURSNDhRQQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ASML Holding N.V. (ASML.AS) 股價、新聞、報價和記錄",
+            "title": "12月重點除息ETF 00713.00918.00881配息金額曝- 財經",
             "summary": "",
-            "source": "Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcGtMM0hVVERydEExTXlMcmR3NXFkUWpRSl9FTTBDQmdwSHd6U0FjMFd4VHNyS29xMDlVM0s5NEktRGgyaldQMl9CZ0NUUm5iNUN2cU5R?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "比特幣暴跌至5萬美元| 全球財經| 全球",
-            "summary": "",
-            "source": "udn",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWnJxc05aTVZZdlRTWDRkQ2VJQk9KMFNNdzdueFIyM0I5ZVVlTWlyNEpvOVVGSVZkT0t3ZHBpUVB2bUVvYmQxNDBsMlFwU3h6?oc=5",
-            "date": "2026-12-03"
+            "source": "華視新聞網",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kYVRlUW1GRG5ld2VKOUNuZ1JKcThMSGRBblRjY3cxeF91dURGSHVZR092QS1TamRPd2hJdldJbUd1WHd0NkFMQkdGelJ2REtJMlJWMVV5VkYyNHFITm01dWV4UkVFY1VRY2xCa1B3?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
           {
-            "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+            "title": "OECD lifts global growth forecasts as economy weathers energy shock",
             "summary": "",
-            "source": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
-            "date": "2026-12-03"
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "What Happens to U.S. Economy if AI Boom Goes Bust?",
+            "title": "Global Salon: AI Reshapes Jobs, Growth and US Economy",
+            "summary": "",
+            "source": "Global Finance Magazine",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUJ0WWJma29PS3JLUjhIeEJpbkUtLUZ1WEZ1aTg3SEdVQktFMVg3Z1htZ3kzejZfRTFUdjNVb1g5enRoT3Rqb0QtV2NidDhRTnZMSENZMlpOSXhpMGw4Z0VGTjRaVzI3TFdaa3I5NGhFaW5nTHZGMEpxa3JJQXBoZkNaVlhnYmlCWWM1UV9hUVFwckVCVDVfaUF5OGQyc2Vsc3B5bTN3?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Germany: Is Saxony-Anhalt's economy really struggling?",
+            "summary": "",
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1Bwb1U4SjF3a2ZNclF1cEFIZGtQdC1pakdwOXJVcTJLWVhSaEYyckQtMUxWLU0zZWlNb05FMDA4SWZxNFBjdWM0Sm9TczUwX09sdVpidlc5elh0TUx0VGpMeHFISjFLRUhJNk5YTmtBa21KVE43QlNzZ0pmTnNlRGJGaTRmbFJmY2lfd25TcHh5MUhFdUc2N2h2b3PSAZwBQVVfeXFMTTJMVmpick5ULXFHb0xabVcwMDZtbWxfUEFuN1JLQm1BZllCZ1JUV2pTRDVuUzN2MndmWW8yR2U1bXBXdzJwSlpyUE5qc1FRWVdXdy1lc2JIaWJxU2w0ZEUtdklPbTBSTWRZM3BQeXFGM01RSHFucWswNzhuRWZTMXNjUWx5Nm41eUY2SUM4R0dwVXBJemQ2WE5ucUpE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Economists cautiously optimistic about Greater Grand Rapids economy in 2027",
+            "summary": "",
+            "source": "WZZM13.com",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY2w0MENlMjMtb2JickM0cXVTdC1qQVZBRU9LYlRmcjJHbTdRMVRKTHdpWFJkTlZTY2sxWDltQ0VqQVdPUFZJc2tyS2dSWVVybjFuR19Vc0FndFFLNGRYZjEzREM4M1ZrdEV2dHVPNjRfYlJOWVFuSHEtREZGS2NYcHdsTnpJc3R2LUJkQmJ6SGhJOWk2d2YwTE1pX293THlPNWJSSjYxeTFlbDN0TTkzZ3dhY3dlU3RWRWZOWHlBaG1qVUE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
             "summary": "",
             "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVdsSWlKYmJZX2lTQTFMNTd6MjY0bnJFdENFdVY3eC1WbnFQQzhVNGcwbEdJeGZSTC1xdXg4NkVrdG5KM2daTGdKclFLNjZOaTJuZ0tJa1dnR2RycDFjSXFibWxNUTNnMVJBSXFPX3hUUTdRY2lEYWJTcGd0d1Y2ZVpnNVZNUVc4aGcyUXNsUC16SklwckswVERMQQ?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVJ3emx0WDBDMEc3Ti1PbnpmMXVSTmdiOW9rRldKbFhhbnptWG0xWHRxQzhXSk1oYlpBVmVpMGlleVdhV2FuLTlwTTRja0ltMXoyMVJxb01DTFdSSEZQRG1ONWQ1OWhUaXdDVGlkcHZFTEVqRU9fRkIwQUFPcENockVKMUU4Z1ZuMlNoa0ZGTE5sZXRqQWJ6MF9wTldodVBSZzdhR0w0VDl4YkZYMkpVUUdn?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Iran hosts economic summit as economy unravels, rial worth plummets",
+            "title": "Opinion | Blaming China does nothing for a world economy in need of rebalancing",
             "summary": "",
-            "source": "The Jerusalem Post",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNUXQ2UE1TRmd1Sk90NDdmZFBSbHIxMHA2LUgtMmZBLWtyU0EtTmxGbUVzc0NsOVIyZ0NpdUtjRnV6QzBQM1RVUUtSRi1vZHRTZlRZRnIyZFUtelBsRkJzQTFWTmRmdGxlWVE?oc=5",
-            "date": "2026-12-03"
+            "source": "South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFJBYV9sRnlNOUJqT0h6U09wTmU5UnQ3aUFMMlNGdHJrOTRtYU1CVGlrbXA2Vml3LXNKWWxCSXpIanhLMGxvZkZfbndrYnVPelJFQ2tXaDlvQm9nRG1FTmpZTE12R21sT0VVZ2E0VE9adXpvNHRlaEV0QnJiR1p6UXVzQ0FFc3hJTHJxMnB3WTI3V21vRmI5TGh4MVFtSk1qSHhmempSYlZ3VUVQeUNqTy04ZDl6WVnSAbcBQVVfeXFMTVU1T0hYMG5fMVA2UFVRWTZwNVdkVU1JS1BueWhSbnNlY1VJaTRuMEdDcTBvVW9WS3kwN1ZYeERMcUF5ZFZOczFzWE5YZ29NaFRSSkRXSWpXMjh1Qlp1NlpDUFdmbFhHalg4UTJKUllac3NSc0h2anl1TVNpTmhSZVdQZmRCMjNxQzU0bjYwSlhLa2RKdUNwQnhfR3MzU1V2XzFKbko2QTVabmg5Wk9GaEtxSU5zSnFR?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Is the world economy moving in sync?",
+            "title": "El Salvador's economy takes off after crackdown on gangs. But many are left behind",
             "summary": "",
-            "source": "Federal Reserve Bank of St. Louis",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0xGX0JtOVRJQ0Q2bGdkcm9ORXFvZXRWU2JReDlKYW56QUNmTTAzTktKemljczRYY3lONGlXY0hycWRmN21mVm1RdjRMakdpYURXTTl0V05lZFRNc3ExZnllVmQ2U01KbDRTUXVyRUloRkFqeHpfV1NPNkRlVGtXYWdR?oc=5",
-            "date": "2026-12-03"
+            "source": "Bozeman Daily Chronicle",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbzlpTFdmck1zUWFXR2tzVE9iRC1CeFllSHRkZjBZZ2dCMkhmbzRvckFDbEpUWEoyZjNPTnVBM2FYVmRMdWIwQzNLOVJVLTY1bDdoNWUxOEdaQ0c2MXZjVnBPUjBlWDZfVWNhTlpDUjBnUFZqazVLM2FoeS1VWkdPZHJrUS1KWG5EY253amM0b3oySlY4UUVGYWYtU2ZTQ190cGJWOXRjaXFEM3pOaTQ5bUotQVhQV19DY29qYlBJUUVOZEJTWEdIdGVma1d6cFplb2h6Y09vRy1GTnNfS0pyenlSNVBCbWRiYmFwdWZJa2QxTDhNLWlHUWFsM1RQSUUtSjhVWFF0OGdReHZXM0hN?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Trump says Fed chair praises US economy but may push for higher interest rates",
+            "title": "Artificial Growth in the AI Economy",
             "summary": "",
-            "source": "Anadolu Ajansı",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1BTSFdDTUFKWnVmWWs2bVVlSy15bTVXUnhuX1FYSXlGZjJIWDRpd3JWbG1jbmx6dU9pX0x1b09tTXQyaVFyeUtxMHhObjQ0WlB6dEx1d3NrTGp5YkhfaEw5M3FJaTM1V1pYdTlscWk0SjZXWTBSVlNFSkN4LURiMzY0ZUp6YnlvSXI2ZUJDeEM2VlgtRC1rQTRYYy1lZmlyclpFZWNXRXh6NHdZVVVzYUczYTJZUjg?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Economic outlook 2027: The world economy between AI investments, inflation pressures and higher interest rates",
-            "summary": "",
-            "source": "Munich Re",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bUhsaGoxckxvNUljZXlMVkZIalJGUWdDSmJJaWNyeEx5RGdPRmVMclJJQWZFQ2xVRldjR3pYc2ZLZHJzdHFNRWY5VzNOUGRWZHZ2c1R5dVhxNXBhMmRVVlZub0NnYThKeU5Ta0FEZEhFbmZlZng4YkJYRQ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "View / Why Saudi Arabia’s economy is holding up better than many think",
-            "summary": "",
-            "source": "Semafor",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTlocGd6dUl2TVhKdUIyQ2UzZDl0X29lQnU0M1RjYzdjSC16aklRN3dxYlNuRGZXcjVXUUhiRXY0U05IcEJXRXltMkp1ek9BYzBNZUg4Vm1hdVN4NlM3WGx0eXVTUV96UFJCOE5TNVFqMWZTNkp5b3pJX1VGT09tcEpxelI1bXBBODlQdVVUamhDbEZuUnpzT1plU0dxZC15dmJ4a3dVTk0?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
-            "summary": "",
-            "source": "MarketWatch",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUpSQ2gydHdQcXlGRTU4X3dRY3VqeXBRMVdPSVlxZEl3M2NRbGF3RFhsZVcxUzBvel9hXzc2dmNzVEUtLWxFWUtQR3pGQnBySG43ZFNWZWYxS1BMWVhESXp4cFBKUWk3SGROMFJfNzlMMDZFQTlkYUR6amZuV2E1QXlyaUR0bFlUUGhKM2FTZlRsUTNCOHRtZTkzWnNjR3llYTZFdWF3TDhXaXBLYzZpWkNsaGoyVHFncjVOWEFUU3MxNVE4R21rRlI4NFZ6ZWJVMTV5aHlUUQ?oc=5",
-            "date": "2026-12-03"
+            "source": "CounterPunch.org",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcW9JNHBhbExzYlB1R2w1XzRkdzM3U2liNzROWTdiTmpMV2RhLUhzTElQU1dQUXh2Sk1KeUxiY0hUS051ZkhjaHdDZ3lkeWxIRTZYNjNXLUpCZmpBVGFhaFlPYk9ySEhvdjZjUkQxa0hZQnFFZFRvdWdPNXNEYmtJUGZn?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "ja": [
@@ -692,56 +692,56 @@
             "summary": "",
             "source": "日本経済新聞",
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZmhBN3p2cW9CSVgtVmJHOHdOMGlFbkZEeUdDWndBYzVPeThZNzYwbjdTTHg0aHo5RlpFeG45bDJKMTI2bVVqZGJ6eWlQYWlXaGlHWXpnQXp6UQ?oc=5",
-            "date": "2026-12-03"
+            "date": "2026-12-04"
           },
           {
-            "title": "経済財政諮問会議",
+            "title": "経済コラム：市場の信認と必要な歳出は両立できないのか",
             "summary": "",
-            "source": "首相官邸",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnUHlUbWN3dURzWG10NzBUNzNqcGJWLUN6Nmg3Q3FjbTg1MGZfNmVxdHplWk1KS0kxREQtNXBxT1FoTHladi1aM3VLaV9sdlJ1aEFXQ2NfT1AxcXhha0lqVkdTR1J6Qm1uVGJXbA?oc=5",
-            "date": "2026-12-03"
+            "source": "三菱UFJリサーチ&コンサルティング",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbl9oWk10YTZ5cUNlZVZVcGNGXzJMUUQ4Z2dYUHhFUllrUXJILWdXRWZnV3N4TVFiSXdHc3Y4QTZ3QmZlcGc3bU5SSU4zVXZaLUVXTldyM0NYVGh4Y2FkRl9id3RaZ2tWUVFBcGdYLUNQdEZFYVZVMlFVMGlNRjZ3M2p3?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "石井苗子経済産業大臣政務官がウクライナのミハイリューク対日友好議員連盟共同会長を含むウクライナ訪問団と会談を行いました（METI",
+            "title": "韓国、AI･半導体需要を追い風に累計輸出額は初の１兆ドル突破（Asia Weekly）",
             "summary": "",
-            "source": "経済産業省",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTEp3YlZuUkxWRjd6UWJaVVVacWZPdnBKd09wVE1ZV1lnYXVVcEpjWHEzNFB5NThkTG9BTUFGbXNSVmR1MDc4cG0zWUliTWtNMTY2OW5XTHI?oc=5",
-            "date": "2026-12-03"
+            "source": "第一ライフ資産運用経済研究所",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52TTBIZENwRFAxVkJONXlqLXFXbldaX3hadkk3cHlSNVROeG4weHZ4ZmI4OGNCcDI2ci1RenRHWk9qUHQ5ZlRJWmdNSXo5ck1aQ0RhbWFGMmRKVGc?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "巣鴨信金、進化遂げる「四の市」 経済循環生み出すハブへ",
+            "title": "経済団体などが鈴木市長に出馬要請 「長崎市や市民のために何が最善かを考えて結論を出したい」",
             "summary": "",
-            "source": "ニッキンONLINE",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xTHB3SmFzRlhjV0pTWEhnX0RFTVhDRHJ1NG5RRk1KcWFhWGplU0ZPaXB3eV9nNWlxUXJmZlZ3NERrcWtzTWNDYzdabmVHVExaM2xLNXdn?oc=5",
-            "date": "2026-12-03"
+            "source": "NCC長崎文化放送",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NekZFMDByUEE2VG5kNHVJWGhmZ1hMRTJrUk9HNlRiNGMwUUNkZHB5SGlNdG1xS2ZfbDIwZ3F1Y3JrTlhLb2RlVnNRMG9PYm01cVB6SVFXX18?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "「政府は経済ミッション訪中のフィードバックを」 自民・岩屋前外相",
+            "title": "再送：ユーロ圏経済指標【小売売上高】",
             "summary": "",
-            "source": "朝日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DMjJ0SXRLRW1oTW1YWmhScmZfeFV6Xzl3R3UyS0YzaUFSNHZyUVpHTTdrbTBXUFMtZUloandlMjFUTmN2d0NuUXpXM1hTM0tqbGRhWlp1cVVzRzNWWngzb3NUUW5xTlk?oc=5",
-            "date": "2026-12-03"
+            "source": "みんかぶ FX/為替",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EYlZ6MmFSbjgzajVJT3ltN0RCMFlwamJZVHI3UVE0WkdPdFBWSm1EYi11cm1qVi1WSjlya21JM2xGb2FqSHVpTg?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "2027日本経済総予測：消費減税以外の好材料は？ 戦略17分野の稼ぎ頭は？ 谷道健太",
+            "title": "「業界や経済の課題を提言、発展に向かう」沖縄建設新聞 代表取締役会長の源河忠雄氏が展望",
             "summary": "",
-            "source": "週刊エコノミスト Online",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWTFtTlZCeEdZdzdyUGRYNVk3QTZzV2FCalZDLTl4SGlrdDdod2FTTFZfdFBsTVl6YTBKSGlkdURqWmdSYU90WW9pOVZqRU94dXo4WFlZTjYxUG44Vmg5a0Izb2dWOUFzWDVWYnVtMGxqNE5jUi1VVjZ2TzJPS1k?oc=5",
-            "date": "2026-12-03"
+            "source": "沖縄タイムス社",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50cG9TV3QzRVlQeldNOHhiUC00UVFWR2tpbGdBaU5YdmF4N2xQN2MwVWtpbHotNjdFb0tYNE05VDZrNFRtTnc0amZzcTRLNWwyMVprZmNSaXJoRnNGenc?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "医療、教育、地域経済を重点推進項目に 糸魚川市総合計画審議会が「第4次総合計画案」を答申",
+            "title": "大阪経済大学と就職支援に関する協定を締結しました",
             "summary": "",
-            "source": "新潟日報",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81Mm5kZEJJV3hYV3ZJd2w3SzdaWEtvUVZETFFXVFZfQ05PcjdXNXBhd25ic29jLUtVSHRfUXpHTnFyemViRnljeW1BNE1zVHVLd0xXWXBJel9iY0FUYUE?oc=5",
-            "date": "2026-12-03"
+            "source": "香川県公式ホームページ",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSWg2U3BNWGFNeHhLbVZrWWh0aUJmR0hzeXFVellFLUdkLUNCelFtLUk2X21pTDRsczB4OTNNUDlxeWc1QVlRc2MtbEoxZ1o2UjJDc0hTVDdOSWtENVIxdFNBU2pkMmFkOTl1R0NucVBTUUdQYWVHckJhOA?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "政府経済見通し、四半期ごとの公表を指示＝高市首相",
+            "title": "中国、フアン氏の米公聴会発言巡り「経済貿易問題を政治化することに反対」（産経新聞）",
             "summary": "",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SHZ2c1h1Q3ZGX1V1b25tNktTTnNrVWFIV056aVUzcmFfUzlGM1Q5SHBRUkdVdm1wZ0dJdy15TGhaZzZ2LWZxdk5oaVdvaU9kNTlZRnUxT2M2bjRUUGpqQUZsVlBtTjZXTW1yMFZzdE90bjVrTEpicW1wLW81RWc?oc=5",
-            "date": "2026-12-03"
+            "source": "Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcTZydVppcmYxQ1ZGSDhHWFYyaE5DaVFoSGROcVYyT1RZVEMxcThNY0J5QVZPNjNwMG5GLXFQalpudW90YnRpeEJMMFVVRXpTM0ZxNnhnd1pfZ1lTeWVNeDV3V2h2YUlnUUh4RGVoNUJOVThaOXJwS3NIOTdiVUU?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -757,176 +757,176 @@
       "items": {
         "zh": [
           {
-            "title": "健談國際(7641)布局再下一城！ 與哈薩克LLP JARQYN簽MOU，搶攻中亞智慧醫療市場- 生技投資第一站",
+            "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
             "summary": "",
-            "source": "生技投資第一站-Genet觀點",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOYkJRdi1BUHQ3d0JtbWo3cm84eW1MM1JCX0VoZjF6bEpsTkdhYkFvZ3lVaVFoX1pvLU80VUlrN1RTd1ptX29nNDlLcjgxUUdWYmpUMk0xNzdUTkR3X3Q2VWVrZkREa3VLNHlocFB3?oc=5",
-            "date": "2026-12-03"
+            "source": "環境部新聞專區",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00dGhLVi1oYmhDYnhSa3poSklzZ1J5Z1lLcEltWUFRT3p1dTFpak1XRnMxSEZ1ZWozUHd0NEg3bXhQaUhReHpWemZCSElWanV6Z21aVFZUN1JkU2IyTU9xVHBWN0Y?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "N-Partner(新夥伴科技)通過「ISO/IEC 27001:2022國際驗證，強化資安治理與客戶信任",
+            "title": "從晶片到客廳 亞大國際研討會探討實體AI與機器人如何走進高齡照護",
             "summary": "",
-            "source": "iThome",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBadFlsOVpvcUswX1ppNDMxZ2pEMjhIdS1QVXVxWG0xcjNWQzJNRXk3bmZzNUFJUTlrLS13ei0yazB3OXN3cnZmR2Q0OA?oc=5",
-            "date": "2026-12-03"
+            "source": "亞洲大學",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95VlpVTE1FV3h2MksyMEhkdTA2NUFGV0V3czZkQ3ZmcnB3dS1YQ3MzM2RXeGNtaEJkcFM1WXNzclNhanFFN0VQWjgtWjYyTVdwRVk2ZTcyWDNxbUxpSzQ2eDJkNG05bEs1Q3JJ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "菲律賓水上樂園迎耶誕 盼帶動地方觀光|國際焦點",
+            "title": "教育部全球資訊網",
             "summary": "",
-            "source": "僑新聞",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tZnQ5VnJEMFp5ZzFmYkdMQzRnWWR3UHF6aF90V082TFhCS2plMzhkTVBFNHE3RTFmT2NNNXdpUUpURld0dEhORVRlcw?oc=5",
-            "date": "2026-12-03"
+            "source": "教育部全球資訊網",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ieTBwUl9UVE1TMUdQQl9LWVZBNkRrZWVmak5ueWtVYmJYMVlrblVqSHFkZUVucFIzckJNYWxlUTBwRnY4M3AyT3I1T29ERHNBUWNMMTRTclMzZWdtUjI5UGVjN1pmaGwxOS12OVBDdng0RV85N29UQ3pBcTRDZms?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "2026 航空股為什麼漲？國際油價回落、AI 伺服器空運需求升溫，華航、長榮航與星宇航空等概念股一次看",
+            "title": "國際奧會發布全新奧運競賽運動評估政策",
+            "summary": "",
+            "source": "中華奧林匹克委員會",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGZBMmxjeWUwTHlHNl9xb29PR0s4bTJuRmZiNVJ3RzFtMzNnNndnRnJwUXN4dFpyWFE5enVUczF5RVE2cmdFNVc2enByUTJGS283YXYwZEMzVGpGcVBCa2R1VjY0MjQxelRBQ1hlc3IycEJfTGJMdGhJNmFPTnJ2V1VSN1E?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "中央研究院-近期活動 | 第四屆「香港研究走向全球」國際研討會：記憶、延續、主體",
+            "summary": "",
+            "source": "中央研究院",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWX1I3U3dnM05FaXY5Xzg1NVkzNTd1SnRqTm9TRHcwMnBjLWpJdWFLWG5KaGI0ejVCYmRRVlo5VHlEMl9sQWNlSzd3ZFhYajFJQk02RlNobG9zcVZhVHRn?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "印尼總統向國際拋震撼彈 已發現價值2000億美元稀土儲量",
+            "summary": "",
+            "source": "信傳媒",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaUXNraHRxWGRiUjRpUUZjMHQ3WExaWmdHYkhQR2pvTU5mZHMyNFI5MmJfV2REd0ktdTA3MGU2QnBzaExtbjRaekxQOW9BNEo2NF90Uk80TEE4QQ?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "當河流也有權利：台南大地藝術季邀國際專家座談 探討自然權利的法律實踐",
+            "summary": "",
+            "source": "環境資訊中心",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Fb0NDMThOZzgtY1dKdFNkTjNzMHNQMWdlUHBKSlNzUzhPM1BSUDkzSWdTbTZBekpleTJ2QU1TVHBnRmtRSFhpOHhiSjBzdw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "2026 航空股有哪些？為什麼股價創高？國際油價回落、AI 伺服器空運需求升溫，華航、長榮航與星宇航空等概念股一次看",
             "summary": "",
             "source": "永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxPOWF4NUw3c01hOVZ6WnRKc3h1YnB5WTMzeGdMRlJjbFJJbXkwaHE5X1FwY0EyZ3dSZzRCWXNlOFhGRkdFR0Zlc0I2Y2dtZnNSRUpxS0tobDBCZUZVSEFFZWFrRlpaQWpyYk85NzlDSjNhSHNSM002ajhVVkozNjYtYkpqVmhmMzI1d1pHcVhYZ3NKcnhNX2RUaUZhdTlkak05QjhhcnJLYmNiVmhuX0RkSWhsQmhaTkJOdkFITEhmX1RtVk9XNjYxVDVoVTRRbWkxVnBTdm5XSjl5QnF2SDNWazAxaTVzeDJpOTBEdFpzdy05Q3Jvd05iZEFXaG1UV0hWaEJvcmRoODNVS1RGWFhTaUo3dHEyRTZzQVBIVElDYzhlMk1VaW83ak5ESzJ6QkdkLThDU2VBOGZ6LWloRlBGYndnMUR5Z3loTW1RdjFUeWc1eU5seWFFeWxiRW1TUUpuZExlLTY0UFhyelJiT1UzSUV0MU9CRUk2X1Y0eXdfbC10VVhaN3VFLWtTR3hpcE5mSFpZQTR5eVhNa0Rqb192NGFRN19KNWJkMzNsNDdfbVZfV1dTblBuTVZ0WXVhM2ZROWdYNUhpY0Z6b0IxQTliSGZPcl9vSlpSaGdJS2FkMEJNejNramIzZ19kaG9lcU5XQzNnMXFKYkt3WHBCSVN6UnhpeGw5bEp2UDBFNmxjRm1mTDhwVmczaWNwOHMtTEFoOXBJcUNBaFZRQVZMTmJRX3BPd0F6SXQwcjNDTzhGWXo1Q3hvZ0RfaWU3Y1kwWVpZTmQ3amR5VkY2aEZ3NjlmYQ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "【即時新聞】雪佛龍(CVX)2027預算著重國際油氣開發，大砍美國頁岩油支出15%",
-            "summary": "",
-            "source": "CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2JDZW4ybXc5VGJBWlhPSlY2ZXVIaERRakNaenBscFExWEtINVdaUGo0SHpqOGtac1RsNUt3UUVxTzBYYVdwQVdqOE15Y3NSMG5qcFA0dkdRLXZMamxsVFA4a1U3aUM2eE8xZWZScnZDTDNyemluVlhHNWJ6aXpQYldxcGpyTUF5RG1IU0d1R2Q?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "中市府出席芬蘭獨立紀念日晚宴 行銷台中購物節國際魅力、深化台芬情誼",
-            "summary": "",
-            "source": "臺中市政府全球資訊網",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ueC16bnB0bEphdFVpZjdXVDktWm1UeEZ1RGFnWHQ3dHRoU3NsX0ttQmhyZnVrUjUtQzVObFoyaDg4SWRGaElBZGdHM3VvdFduVlE?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "台中國際足球園區首戰登場　48支國內外勁旅週末熱血開踢",
-            "summary": "",
-            "source": "ETtoday運動雲",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80ek51eTVLb2JUQTFIQ0NxZ19NUkhOdW1KVHhtamFzUUZNdlE4N3FPV0hmLUYtQVUtazUwaHpubkFOSktrVHBfSTZTa2JmS0l00gFPQVVfeXFMT0YwMTRXYWJyV0RrQkQ0V2tZczRIWVZxdFlaY3pnam5hWUgxNG1sWldrX0pfX2JFRGFxVk1ScnhOdWluOWR2a0JvaVVpMzI4cw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "富邦攜手台大育才 國際政經學院「忠興館」啟用",
-            "summary": "",
-            "source": "自由時報",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GS3hvWjA3bXhkX3RDYnUyM1JUVjJXN29qa0xsakxZQkZBX0tCSFdLZFBxNXJ4YnNjS3M1OHI1MHVFLW9hWkdtTVRiZThEV2NqeENDNC15RVM?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxONkxJNWktT0YyTll2cFdLdjg3UWZ3Tmtsc1ZXZTNPNVZ1TXpycFBjclN6eDVwQjRQTkZPTUdYaDdWSlM2eWQyZVBWUGplbGJzSzBuWVhMckViOVVMcjZlWEJ2ODYweUp5TE1ncG9CdmxaeG1YdVk0d3pQZGc0T2liLXdXTl83UlRUSlJMbTdtT0g1aHFYQU9HaVpId2VBQ0Ywc213d1piWUFkb0l1elZYc1AyeG9HUjNLNVNVUTlHdF9GdWtJZmw5RGpiaHo4Zmt3UllIeVJVZWxoUTZQMkUtanE0YmlmcGFzMlIxZVFFc0VlcV9vU2VCYVFDNS0xYW91emVLRzdIcFduZ1Iwd2FjY2llTHNZUXhJMU5scGdBVzNnMEFCclhxbGpsNG9VZ2RtdTdtZHRrRmM3UkdDWXhKdUlSYno3S01xNFFRQlBNdHZrQ3VSV01CcUNHeG8wdkxtVFNmYzhhWVlsQjl1cTBXWFdSZXctN0dfMGZGdmZnYmNvQncxcVh0NVc5STZyUkwtMlZJMHhTUHhHbmlZaURfWEg4bjZNRzBIMURLZW4wTEtZcUx0WTVkMnd1am9rTEVNLUdxZURsZzVxQlF2dThWaTlGV3RtVWRQV0ZvWW5GbWl2VXFaWkVxbURxVkV4VlRnd0FIWjB0QnFmbVRtOHJJR3ZLX1Q1NnVFdmRlX0dTOXRhUEhpV21FTC12TVJUSGRVdWhKYWtTa1o1YzJhTU1tbzhTNnZsbVh4SW1nanpEUzBiYXpwaW1UYmJOSlNCN1Q1QVNQc2F0bFBlNllHLXZydEZZYm9ha09tOFFfWmhDbHMyVFI2cEtTdjg0WW10aDZzWjdiOFpNYmtMbGNFSDNaUzNaN3ZRVWhsb1YxT2lBSURRUjBJM3BHZGlR?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
           {
-            "title": "California opens world’s largest wildlife crossing, delivering on Governor Newsom’s promise to build more, faster",
+            "title": "The World Has a Fertilizer Crisis. These Farmers Have a Solution.",
             "summary": "",
-            "source": "California State Portal | CA.gov",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM0tuak5IdWhXZ1loOWFYUkRETVkyRExfQ2NXT3R6V0E5TzExRWZ0RnNiaEY4bWg5Y0NrWlNRWHlYaEwxVFR3TUFHcXUtMVJ0Uk9nRlREU3JMNDN5aEl2NG12QnpFX1IwLTVlanl1Ty1NaWMxV1VkMjRIUkpiVmR2dzJncE5RcjY2Ry12UDdTNnYzVm5UR3V5b2ZVbnJ1enRfM184blh0N2k1aG94akFxUFBtb3o4WGpqb0F2ck5UVTNHcHM1dTYyZ0hoSVl5WmVVSVplNnQxM2ZOMEpQ?oc=5",
-            "date": "2026-12-03"
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTBoNzMzbExSd19RdXk0RWdLMURYS2puUXZCN3lPSGdmMl9oR1hkMU13UUpPcFFpc2FjZ194Z2NqaF81cC1kNnFaT25YZkxEU3kwY0NGbWdrTVdfbTZCcFhJeTYyN19WUVhKYWtaMS1udlF5eDJxczhXN3dFcHdKRXRCQUp3ZFQwQ1E?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Tiger Woods makes birdie on No. 3 at Hero World Challenge",
+            "title": "Salesforce FIDE World Championship Match: Gukesh and Sindarov size each other up – International Chess Federation",
+            "summary": "",
+            "source": "FIDE",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3FXOExhV2czeVBrdzMyUlpJLWhoelVheHRHRjBoczlVMnBNdXBSOUcyZTJGOEdMckJnVUx2RHJ0dHpzZVIxWkdWYXl0Q3VfSnZiSGI2bWo1YXl2NTBaMUxfX1ZCdDhRYXlsUmlTZ3ptSElCTE50SFpLNmE2TjZUQVUxNnJuemNFRUVkNzF3SVZKV1c5TmVMY3RTUV9xdnp3NEZV?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Hero World Challenge: How to watch, TV times, leaderboard updates",
             "summary": "",
             "source": "PGA Tour",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2tuU3ppU3JGWEJDT05ZaEJXTlA1b0E4QjdZak5ZQjRyMFItOVRsUkotbVhhbnBrM0pQTnZCblMwSWtTemtUOUVfc2pEY1VSMXRNQXdtdmtSX0I0RmJOOUJUaG5jR2s1MldhVW4wMGtWclhkSE00c1FmQ2hfbmprX3VFMzg1akVUMHRjMFVxWHo5TGZyVk92ZTBKTEl6Q1NpTXlXLU9pNDFZWkRiRmZQbQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1Jqb0k4R280WFBBRDJFMVJGNGlzTVNaRE9Cb1hoZHhERUxZb0wxazlqZlZRSTZUaUYzZDl4OEs4QlFfaGVvbEx0Zkt6Zm5aVW8xQnVfU0l4Qkowd0VDb0VYM2hDajhNMVZvcTl4ckd2VE9NeTkwR19iNW1UOTRSR0JOQktmb1E3QzA0OWg0ZzFlOXE4SjM1YWZxZXI4RGZFZ3hwd0tnS053bHc2UHQyVThmcGVocWpMOUF5SVNoeWhXV1VTTkcyUDJfLWVseHI5cHFFOV8tUUt1X1pn?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "World Championship: Sindarov v. Gukesh - Game 9 Live!",
+            "summary": "",
+            "source": "ChessBase",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91SUFvWGlZU1liUm50RzlNSWVQak5nSFB4Sm1xVm1FTXZnZUlhSUg5WUo3Vl9HVENqTkowMGQtR19OZXh0VWFfdnh0em9iVGM0bUotNkNUYjNtazJ0VXB1dFhFeG9uRkYwVVE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say",
+            "summary": "",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5",
             "date": "2026-12-03"
           },
           {
-            "title": "Curzan, Curtis Trade 50 Back World Records on Day 3 of Short Course Worlds",
+            "title": "How To Watch FIDE World Championship 2026 Game 9",
             "summary": "",
-            "source": "Virginia Sports",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnWVZtU1Zzcjg0QVNoSERfa2VsOUVyYVI3RERISHdPdHNHWXQ4RDRqYUs0al9lTXpqcUVNaERENGt0dkczd09ZdW1BaFNENkRkWWM2ajFGLWNLa3Vra05QQklYNFdhbXAw?oc=5",
-            "date": "2026-12-03"
+            "source": "Chess.com",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Men's World Cup downhill race at Beaver Creek canceled after heavy overnight snow in Colorado",
+            "title": "2026 Short Course World Championships: Day 4 Prelims Live Recap",
             "summary": "",
-            "source": "CBS News",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLU5SN1RMUTgzQmRVYnVjdVdPY3ZrZXNXM2JQQ3llNUN1T2VDUnBocFdLenlPR2d2OXNOWlNyRGRhX3dKQ3ExSlU2SGltSV94ejRyS2NLUElQUG9CMHg4Ukk5aFY1aGN2NEZkZVduMWtWcmI5V3dvaVNqVldTdmllZF96SzhRNWxyWTBWOXFUcVFCZUUxNkJ3ajNWRlAtVGJyQ2hLYUU2V0Mxd0JYY0dzMVhWcnJHLUJyRktN?oc=5",
-            "date": "2026-12-03"
+            "source": "SwimSwam",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGdsTUdFQTliSUZ3bFliRzczT0tLRTlLOGVSTjI1c2p1RlFyUXI1eUxrTmhPTFVwSG5jTm1TdHZvM1RmRE9CbjEtNjg1VlQtdDFOX1E1TUJFdVVpb1lCU3lhU0s2VWljYU9memVleFFialZ1d3JaUG1TTkkxSUpfUE1Cd2EzaXBYSVR2MQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "There are now more than 3,000 billionaires around the world, as their combined wealth hits nearly $20 trillion",
+            "title": "The world doesn’t stop when yours falls apart",
             "summary": "",
-            "source": "PBS",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlFHSlBfQmUwNDk1YnNIQ2dTWDl4Q3lqMUVndmhjQ3A1T0hGSGp1UUdZZWdrNnU4NExPZHdmS3I1cHg3ajRlRDJzOGRhMlNfZDdmWnlhX2RicWpkTV9lUTBhNDNqcnFMdWptX1ZqYnBSOVBvRVRoMkxVYVlQZXg1bzU2aWI3MzhtbXJuZmxTOVJ6VmpmbHAtak9yaGFVNENTQ2tlbU81dFFsM3UxMnBaQ2dYTDB1MVMtNEU2eTZadGdNRklWNmpuWVBXVG5nUzJFcHB5ejUteXdWNDBw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes",
-            "summary": "",
-            "source": "The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW5NbTdBLTZjUlFDeG5ubDBfd1YwQW5zWHNhTXlKNVNOaHpuXzVUXzRqbEI2WUZ6aTI4NFV2Z1IteFVlUllmOE5jb2kyZTVMQnhBNDlQeXN2blhpbTJBSnU3Vkk4emJrbDg5VjJiRk83ZVVKRDd3NnNpWWdZUXljc3NwdFpiYllvVnQyNmhSUk5aRGIxdzBwazB1YkE?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Life Saving World Championships...",
-            "summary": "",
-            "source": "Manners-on-Cricket",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45THRkT0J2OHJYQlBjbEdoTnlmak1QbGFLVjhJVmxmVFdwQ3pvWjMxckVfUk0yNWNlenVqMmd5blZVQnNXUnh3dXloZDZoZ1ZzYnZWVmxUazFxeDhsMmM0emg1VUVQdDhfakhRdmxTZmU1YnA1NWE3bFVDbw?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "World of Warcraft: Forever Raids Go Live December 9",
-            "summary": "",
-            "source": "Blizzard News",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJUbU9rYndaRy1jU20wTGxzS3RLZ0syZ1dOZlpLOTBKdFdDM3NCcDBDeE8xa2IwZUxEOWxUX1JFelBPcGZTTTQ4elNsSkhPNEhnTWdsVUlRdzV3d0JBTlhuM3ZtdC1kQTBrUWc3ZWgta0Exd3A0X1dSVGZsZnR4M2ktYW81TERHVUdRdVE1WXlObWtQVjJuMUVoUjhBbFdp?oc=5",
-            "date": "2026-12-03"
+            "source": "The Baylor Lariat",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3hPcDdxb29iQkF6MnVqcUZfanNPSkZqTGluSnh6dnI3MHdKb3hOS19pR2N0Zm5RR3ltM0hQN3Q0VnpzdW1CSjJmM3RobXJzdExIZFgtd2pqa2doZEk4MENjcHRFSFZsMnVmUXFRWEdVUl9Cb2hqV25rZmhCNVJXcjJ5b2tXVkhy?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "ja": [
           {
-            "title": "国際秩序が揺らぐ時代に、坂本多加雄の思想が問いかけるもの――『日本は自らの来歴を語りうるか』がいま読まれるべき理由",
+            "title": "国際刑事裁判所（ICC）・慶應義塾大学主催 第2回アジア太平洋学術フォーラム開催",
             "summary": "",
-            "source": "新潮QUE",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQR2lrek5jb0ZxV0pZUHR2YW1HZEFWUnJ1ZXpMeHNHZDk1bnRBZTZNcW03OUVHT2ZjdVJnT1lMaURrRG8tSnNTdnA1TUQ1eFp3?oc=5",
-            "date": "2026-12-03"
+            "source": "慶應義塾",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CMlhHbVlQUHlhcHZWYWcxb3BoX3ZNbVJVeHRJd2tESTJPd1RraFBrVTFLaTN4LXRiTjhJRVRDYVBVTDViZlJicmpxN1FDR21EQVUxMjcyUVEzMVAtQmJz?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "東京国際大学 小西 利空 選手 2027年新加入内定および2026/27シーズン JFA・Jリーグ特別指定選手 認定のお知らせ",
+            "title": "分子プレカーサー法による成膜技術を「国際ナノテクノロジー総合展・技術会議」に出展",
             "summary": "",
-            "source": "アルビレックス新潟 公式サイト",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtLVc5amFfbGEwazNLUXpCTG9qWGhydlUtcnNaTlhTZE1xdThVVTBEOTR3YzVVVTFFX29EYS1adHdsWmJkaU1qM0NiQkhWZw?oc=5",
-            "date": "2026-12-03"
+            "source": "工学院大学",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Lc1J3eS01QWZGS05FMHF5WC1ZU25EQVBXalBwUVNHUHo5UmJpZDdhaG1QYXZrcXAxWENYelhWVm03WWxNN0o3VnF2XzFiblpka1BQdlIyRDdST1pV?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "国際障害者デー",
+            "title": "【国際教養学科で、世界を旅する！②】フィリピン セブ島で海外インターンシップ挑戦",
             "summary": "",
-            "source": "公明党",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVdqWXZhN1dOWFJPQzVpOU5Ed3A3X3pQemlhUFQ5RFpvenEtYlhOTERKT2F4VF9QSlliXzZBZXU3OUNlOWtJeHN3eVFyNXpka3F1QnNDb0NDY3BpTnc1UUk0UjNQbGpBd0dXM2RHVmVxNFhRYjA1MU4ySUFvX0xBNHZNNlZkT2Q1WG1CbkV5OEdfRGx1TE5Lc1g4YUxpSFdpNEJBWkw5d3dIVFpfNkxvOTlrMHhYbVpwWlViQjNFbEpkZXpEUHc?oc=5",
-            "date": "2026-12-03"
+            "source": "www.siu.ac.jp",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0U3pjOEo1a2pQazBVQ3FPb2hxVEVzVGhfdXprNE5maHpWUHdrVnBjdTVGODVFY1pTNTIyaWV5OUFoRnNYX2NsakJkcVByM2dILURncFhzOFl6TmNh?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【インタビュー】国際空港上屋・岸本浩社長 デジタル化推進、成田新貨物地区見据える | 航空 | ニュース",
+            "title": "服部勇馬が福岡国際マラソン欠場 右恥骨筋炎のため（月刊陸上競技）",
             "summary": "",
-            "source": "Daily Cargo電子版",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNFJQNVQxaklHLXE5Mk5EV0V2RUdwcUgwZExXandsNDNxVVh4VU9lSmEtNGZqQjdjYWJCWlp4OWQtVFQ3cGxvY2hiUzU3WnRkRFU0aTVHYnZuODBjbzdZaUdzYjcxSndl?oc=5",
-            "date": "2026-12-03"
+            "source": "Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80ZnhTekpOUGFPSzhRVFZGdjVXN19yQ25wQ2duZGxqSTZxSENoN1R0ajl5bldmaWYweXJuY1FMRzdNbWNabDMwWVFsT19naU42dHBtZk1CRFhTb252b056UVNsNTdkNHA2M1AzQ2l2TVlnekZYc0hsanBfdHpZdnM?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "揺らぐ国際秩序をどう再建し、アジアの未来をどう構想するのか～第３セッション「日中はどのような国際秩序やアジアの未来を構想しているのか」報告",
+            "title": "スーパーGTの2027年公式テスト日程が発表。3月の土日に岡山国際サーキットと富士スピードウェイで開催へ",
             "summary": "",
-            "source": "言論NPO",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnTjRLSklrcnRFSnAxVGpJUmpITy0wVUZwTWFZcjdaWWJLNmdWVWZSMzRtOUpSTC1GcDJ4WjBPQ3FMV1NTcWdqSzBjSFV4aEN3WFVfWkZ1OVJnX1hsM25GdmdMSQ?oc=5",
-            "date": "2026-12-03"
+            "source": "autosport web",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yVHl1cUk3dVdxWjR0RUF6akd4VVpPano1dGowV3UzbHVVNEdveUJ3RmN6eXBpcVpYZzJCRTI4UWduODA3LVdqVjJqNUp2QQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "「パリゲームズウィーク」で日本企業が存在感、主催者はイベントの国際化を推進(日本、フランス) | ビジネス短信",
+            "title": "日本規格協会と本学の間で連携協定を締結しました",
             "summary": "",
-            "source": "ジェトロ（日本貿易振興機構）",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QUHFNSVhVMkI3Tml1dkNtOS1GbzdyVmozRW56dU9UVWZHY1dydkFXRExURzlQeUQtNVBUbGRZWmxPdDdfcVVsOGtuZm5vWlpjR3FmMXVacldPTzBhZUlCN0tYSTVuRlFKOVVZQmJB?oc=5",
-            "date": "2026-12-03"
+            "source": "大阪大学",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00R1FnZ0R0cnF4blhaQ0NhaGQ4NUJmSkdWN1lsUG9xd2hfRDFWUXJmWHEya0dwTUpLTEJ5c21sczFMZDBjREIxUU5QRmFMX05wTW5PeFJRaEJ4RjlaZlFLUUk3QkM?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "シンポジウム「揺らぐ国際秩序と米欧関係・中国の変容－日本への示唆」を開催しました | 国際情勢・通商 | 研究分野",
+            "title": "国際関係学部有志で国際人道法模擬裁判大会に参加しました！｜ニュース一覧",
             "summary": "",
-            "source": "www.keidanren.or.jp",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1paEJXdllvbERxTHQxU0ttQURvYUNQZ0U2TUZKM0Jick9hcGJPUnJmbEMxZkU2Qm9VWG81QlBubWtQY0JHbEVaTy1MNFhZMUVQMXYySk5xZEc0OVBMRTdXaW1nWm9JSmhpVmZB?oc=5",
-            "date": "2026-12-03"
+            "source": "京都産業大学",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wNGh1anh4aHVKTF93QXJxdlZESlhkbGE4aWY5WjZqWGF5OUNoWmxTVGdGS1ctTnZHbHpzUUdxMXcwVnhIX2NLekdSOGZjbVRyMnQ5SGgxcm9hT0Mw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ルール無視の「IUU漁業」撲滅へ自民が議連…国際会議に「日本の参加がない」と危機感",
+            "title": "国際関係学部米野ゼミがフィリピン残留日本人に関する勉強会を開催",
             "summary": "",
-            "source": "東京新聞",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aWUNRMThaSnR4REhWTVdCSGlwMV8wS1VmaVgyclZJVEJMSlk4Y3FLelBDMVAxSmcxWGNJejBMU0FaRlE2NmtxVUlJZnMzXzRqRXRv?oc=5",
-            "date": "2026-12-03"
+            "source": "静岡県立大学",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nSnc0Yzh6dGhHTFRDMVREaGZ2cUpybGdiejZBNHhpWEFaSHpIWnFuTktVWjgwNkV2cGR6SEdyOG9Wc1FlYzlKcmxyQVJqNEtPZndMcWtKTkZ1LWs?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -942,83 +942,83 @@
       "items": {
         "zh": [
           {
-            "title": "快訊／黃仁勳認輝達晶片遭走私「供應鏈複雜又龐大」 已組團隊追查Megaspeed",
+            "title": "黃仁勳認了晶片遭走私！ 陳重銘：「這類供應鏈」恐受傷",
             "summary": "",
             "source": "Yahoo股市",
-            "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOdjJYTjNpVmlOTF83QkN3MGQtcGtWc3QxQzR5UExWanVJMDRwc0FTaFh6YUpWVUhDUjQwbUVuTzdYX0RXNTNzRzJZZERGVkFxODBSSHpGWDVpcllTQ2EzakR4cGJhWk9weTQ5MUNfb3lVcThmaDJjMnpSWjV2YVlIYllrTkpKLXBwSGNHbFplTWNrbXBoOTFPMWw0YWlWaUZTZ2NWNFFXUmE4S1VlWEhGTDZlX0tFU1JfU1NyaEVJaVFUTS04VEp4VTlOYThoMkktT25USHFmOFlGZm84RDQ5dy14WXRXSVAySDZjN1Bmd283OXZ4LXhScUc1c3NidnJXX1VwV1I1TTZobW43YXBDNk02c0ZpTnhLMmlZcHR6VnBNcHRrNU01R05CVmVYVVJTT0h5WGR0cHhXOWdiMElOMHJVZHRPdC1XbENCU0hMcVNrN0c2aVVMSk5Xc0VwMFhIRUlnNU5UZnhxOE9NcTloM1oyNnNHT0x3YTRfQTNNSGIwa0V5TEZFYlhVd042UTAwY1FKdjQ2QjVNWWFKSHZzbE9ocGlFaGItWGlUVi1Gcw?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPdnBXUThGTzVaWm5sYVhFOFIzUTlHUmRmZW84ZWU4YjRvU1pWYzhhWnBvclJQS0JXWnJTclNnak1MbkN4eTltZkJXMExqMElIVjBKdFJPc3hXeF9IZ25lcDFodWZNRDF4aTg4LTg4T0tmRmJtM0Z3MzVHLWVYRk5Yclk2WWo3cW5wR1Zlelh1Vm9VZ2tDZExJUm1VVGtSbEhqaXJPTTZheGY4WG84Z1gyWlJBdTBjajlPTEdSRk93THgwVmw0OGJkbzdXYmExSXJRU2pDQU51M2lXbXFwVXZDdDFBUjhjRzBOcXFTU2p1RXZteVptemFhRkM5NHl0eTlSbWVYNkk0RGFKaGNpX0FQM2lTWjNXSkxkaTM0d216blpNRnNkenFzbk9NM21ndktnU20waW1VbHg4cWJ1eHRfVGNQYVZTaVBuZkNSa2FNLWVxenM1cEZkajF1cw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "電子業範疇三碳排比重高達9成 供應鏈碳盤查成關鍵",
+            "title": "量子電腦商機浮現！這檔台灣供應鏈已出貨、今跳空漲停",
             "summary": "",
-            "source": "DIGITIMES",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdERLUlRVaVMxcVlVRTRZR2dldjJ1Z3JrZGZoekZPVmZCZ2lqV2REb0NBeGR6Rlg3R3hiaVhldnp4OUN1RFc5X2J4dEE4bWlvZzVQZ3JYaWpHTkpHMXJScUlhQnc2aU5CRElLeVllaE9OWE9YT2xoR1JBU0hlSk1zNmJBNDlJempFU3BBYUdn?oc=5",
-            "date": "2026-12-03"
+            "source": "經濟日報",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odHgxeW41Ni1ISnR0S3lEYTFuRWJKMFFDT2oyUnBpRjZ0RUF2X2sxSE9teTRFaFZ1cEFNOUtDWXZrakRMNUVPdzJ0QnVGM1BzY2lMazQ5dUdzV3fSAWBBVV95cUxPcmU3MGc4Z0tTRV9qSG5SN2g5U3Y1U3BIVElZVjFvZGVWTGxSZGEyRTkxUVlQLWNVcm90emNzRWJ1ZGQ2TGt3WnVld3FTSjJvZ056NkFqOWFyY2JFOGZ5TUE?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "XR 產業 AI 時代下的台廠供應鏈機會與佈局",
-            "summary": "",
-            "source": "TEJ台灣經濟新報",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXb2RfLTVOYl82ZjRHMloxRHhXZXRmLUtqMnVqeEFjZWxQc19qWHFocHBDNU1VdVVtTlFHMmU3OElqZHZocm5wOC04MkFzQkdnSS14eTdja2xBMHpYVmZLelhxeEV2TUVhQnlldXhMSW45U2xIdjRMSnln?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "曼谷專欄 - 美關稅再度來襲 全球供應鏈恐慌",
-            "summary": "",
-            "source": "RFI",
-            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQTVBXQTBGdVY2cV9WNUR5N291czE1ZlVianMyQVpKTHdudVEwblYzZ2ljWkdLeld3WjlNZmJEdkFyNlNmSGZIcUtwdkF2V1V2aUZfUU54dUZfU1ZaWUNuSllvMWVYZWgzVlZHM3BldHc2YWlfQmFzQ25mUjNfeWRVOG01cjM3NDVzSm5qdXZKZnI1Y1ZiemphWm11MEs1VmcxNEFzWlhINzZGOFRiNTRUaHV0RlFTaTg5WDNFRU9fUEhPNkg3YVphRzBVem00bDZlVGRNblhKVU1lc2c1LWJOZzVkQnk4MmUzaktKbXZqOXZmZTBTeC1YSm1MU3B0SHNQSlVOMUFyU0VQbnh2SkUwYm9lZDB1dDdTWTBXc3RTLVozdGVGQU9iNEV0aHVVdDZZWlFTLUhQT1BXYWZvUmpWY3dFbzlmT0s5MzZ0b3RURU42QQ?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "OLED版iPad Air傳2027年春季登場 供應鏈面板產線已提前啟動",
-            "summary": "",
-            "source": "科技島",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmc3RiQVBLMGxDcFNPLWdXOENrVFpVYUZUbEpaUmVCRDEzTjFFT0FoU041eDA3ZGl3VkFEZkZhUlRkZWtxOGVVX3RBX3RxNlE?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "協創數據(300857.SZ)：公司積極推進算力供應鏈多元化佈局",
+            "title": "野村：2027財年亞洲AI供應鏈維持中性立場，波動加劇下主張更均衡配置",
             "summary": "",
             "source": "TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95bkN2TDM3aXN1T2hrSWdNOUtfTVBVQW9vN3Q2RENkR0cwSEtrZzZSSERKWVJaYy1tSENpUjQ5cndoUW5rT3dmd1I2cGZZSDdsX29VdVoxZ0R4ZmJjZ1F1aWpZbUhCQXdVS1E?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BNVZBWXUwSlMzVUV2RVBTa2ZXeXVSTFFrd1BLYlhWYjM5SVhtaWNQMTJHMExhQktDVE05VV80N2otQklsUDhEYUkxYklJdVh0U2VpUkN0QjJxY3BoUTl3Y2tEVVVlYVhFMnc?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "TWA00 加權指數- 人工智慧需求爆發！台廠供應鏈前三季獲利亮眼- 股市爆料同學會",
+            "title": "機構：國際形勢變化增添數據中心建設變量，AI供應鏈成長動能或承壓",
             "summary": "",
-            "source": "CMoney",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44alY0c2dNeWR3cFZrb1doYkZ3NlpRRUZaYkNJQ3FTZWpNRTNJanVxU3VxTVgwc0JPcDNlZEJubzFIYlluZlNuNzdKSU16U0Y2WmpNcmRJMnA?oc=5",
-            "date": "2026-12-03"
+            "source": "鉅亨網",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3MmdkYlF1Z1AxNDZBZk1aYnp0VXl6aG94Vzl2UnJ1d2FQb2xycnl0WWFqdTZ0ZldtbS1fUElHNWpjSjJBZ2RlWE1UZmJHSlE?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【即時新聞】寶僑(PG)擬砍3成供應鏈人力，美初領失業金降至18萬探57年新低",
+            "title": "TEL台灣深耕台南 強化半導體供應鏈韌性",
             "summary": "",
-            "source": "CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlBcENUTUt0V1RTdnN0UTZQTW5zQ0hwaEhmR3lzcTNVNWZkaG9FNTQ3QkM3VEN2enJfbGhUSVpSSVZObVJMVGlNNEZrZTh6NlB6U3RncFBUMWN3RTFXMHNSTGdfNlVwS0RtWElYaEJnUTdDVGozRHhPd25BZEhWMElSNVBCbThjcGN6UERuRmU?oc=5",
-            "date": "2026-12-03"
+            "source": "自由時報",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zR09xd1BoYzdBd3lvSUotUUdvSDFkVzB0OUE5eTg5dG9pWFhBUGtJS0l3TmhveHZlejJMLUtudmhNTWdWVUZfUFVHaC15MW50aW9XNUpoV2Q?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "黃仁勳聽證會牽動AI供應鏈！美國半導體在地化受惠股曝光| 財經",
+            "summary": "",
+            "source": "Newtalk新聞",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pamlySE9RMlpPN1RQbmZIdG9ScGxjQnFKeUxUdHZFcllsY2U5c096Tmh1QTNYNUVxVHZZRFpZb1FxZmc3U1RUb0dOcUpiNjk1eXI4RzFwMW9ZMUk?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "越南電動車龍頭VinFast的背後，竟然有台灣供應鏈的身影？",
+            "summary": "",
+            "source": "TNL The News Lens 關鍵評論網",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZkR1ZkVSLTB3RG5mVnM0aEotRUJXZllUWW5uZW0wVVozZElabUZEQkE0MGlQSlpmUTdxa1lvbkZWeXdHbzlieGItZFNMRHJBakRwZA?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "直擊台積電晚宴　供應鏈、客戶雙會場舉辦",
+            "summary": "",
+            "source": "鏡新聞",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGTHlTakVEUDZLeVVPcUFBMFBoTHlsSll2REtXNTE1a19ENkZLX3JZU0hiWGxQa0VjSjlTZGk2TWdKX29YckpDbGhtNzMtUDA1WnRWODdZTHrSAV5BVV95cUxNM0l2X1d3NWZnekdBNXBKVmxiVm5KNzJ4Q1RoM2g5SGk4U18zYzU3ZndOa0xuTC03TWlMemIwYzV4R0Y5OEk3c1pYNWJLVzZtUHd4SFpOa3pRNkw4M3Vn?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
           {
-            "title": "Don’t pave the cow paths",
+            "title": "Walmart's Growth Strategy: Supply Chain Modernisation",
             "summary": "",
-            "source": "Supply Chain Management Review",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxanE5TkRwNHIxdVBmV192RXZyLU1Ud2JWcUU0R0loeW84U2xGNHBDbEUwUG10WlV2aEMtc18zRnNWb2dYTXVZc2tJUmQzazFqd3F0MXg4dTQwXzJ6MWdmU3VB?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-            "summary": "",
-            "source": "TechCrunch",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlRrWUlFMTRWYzZQUXVHSVpGTHZadUNBSzB6U2UtWmwyYUZ2UUFfS09UdWZZUElXUjM0WUdhT1RvLXp3V1JnSV9jTV9tZDU4VFl0RGE5VTBNa21hT1RMc2JWeGxfbnpfTUJ5U3lFRHVxdUcwNVRMZC0xZTA5UnpJVXY5STVaODZUQVFyY2NfNU9fM2JxbklOTkhmekpJRXRxT2ZHVlo0clR4dw?oc=5",
-            "date": "2026-12-03"
+            "source": "Supply Chain Digital",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTRHV1l4WUQyYXNoRXFrVldEY3hDNTFCTW03RS1ZSVM5TlFPaUxqamphcE9NTzVzbm5hXzhMc0RKdGhkSFNSbUx1d3U0Xy1rN0pWM0EyamhnZU9WOUhidy1HbjB6SUFsOUhSZTByTGp3M3ZBcEpmbXdaWXFEN05Jd1hQWndLcFUxbGlJSEVxaGY1WWRId3FfSjlkMW1PV2U3My1n?oc=5",
+            "date": "2026-12-04"
           },
           {
             "title": "Cybersecurity Supply Chain Risk Management (C-SCRM)",
             "summary": "",
             "source": "CISA (.gov)",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmJRWlFFZDBtbGNFcWdhajg2TElfeTNua3J2OF9xZThMNkZhMnhReXJJSnRHcUFyc1ZUN1NlTWtOLUMzcDA4NDQ2cXJVWkRVbUNVanAyX3p2bnVOT1hOa1F5VkxQYjFYMjdpaWZaSDB3UW12ZmRYai11Y3I5SmkybXQ0RmRrcENBRWpPanZ2MA?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHBwVURfdFNXaFpTdEF1TWM0dHQ0UFlmUFVycXpGbThsMGpVUXpQN1EwdUVLcmFJSW1wYko2dWxzYWVNNmFPU09zNGJSVEhOMzczZ2ZJYi1GTVJvdlpHZEVuTng0eUFyVkc1dEgzNUJwWDJsckZTd2JBQkRZSF9vNEZVR2tYU3dKV3E3M2NFSDBOOU9ON1FTZw?oc=5",
             "date": "2026-12-03"
+          },
+          {
+            "title": "Why waiting for certainty is becoming a supply chain risk",
+            "summary": "",
+            "source": "Maersk",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRm1OYjAyMWRyREJFTm1nVURnTXo1ZGlTNjJlVWN6c2FKeTFZLWJqRmJiTEIyWHcwYnVFTEg3THBvMFZGM2M4UW9TY2VvczA5OE9JNy1JWWpSSnJUbC1KZWNacTJ5X3M1ek5oSl9xWkczOGdBZExoSjVaZG9RUmFYcmZkMjBIY0tFLUpGX2htRHR2UjFIb29JX3ZBLTM2cUVrTlpBN0p2U2YzUGFxajR2Yg?oc=5",
+            "date": "2026-12-04"
           },
           {
             "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
@@ -1028,31 +1028,31 @@
             "date": "2026-12-03"
           },
           {
-            "title": "Nvidia, Anthropic and the Battle for AI Supply Chain Control",
+            "title": "Here comes the new supply chain: Is your organization ready?",
             "summary": "",
-            "source": "Logistics Viewpoints",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenlRQlVBX3MzVHp6ZEp0ekFjdFRyc0x1YlhRejBicGppZTlGakxoVlFnUEFVbEx4X09acDBwYWlBVmY3VzY4WGtWWmJYZ1hmUDZocm5yMzRDQUxtSmRIczhORFJFYVppUzlnaWNTQ29Wc3BpS2NRQWZRMXp0aGNWc3FONkxlY20zZkFPS2dpRUZLSWxZeFcybTQzZmRpTTNMSElvZktR?oc=5",
+            "source": "Supply Chain Management Review",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOXNSc2gweDhfb1RJRkhUdE1rd25qLTMtLXY2aHhPdTJhbWhrM1E3UDV6TmpHeDNRemctWUtodS1oS1gwc2NraVprV3RIUEdQVkZLdnVNNVYxclk5cEFKSTBoY1A1dy1ZTTBtcDRSQjg4SUlyd1hIdDB1NnNQMkdiY1piSDlUMmk1VjltRVA2NExxWGpBTUE?oc=5",
             "date": "2026-12-03"
           },
           {
-            "title": "A tool to help Wisconsin manufacturers build stronger, local supply chains – College of Engineering & Applied Science",
+            "title": "4 Best Weather APIs for Supply Chain and Logistics Teams: Comparing Forecasts, Historical Data, and Route Planning Features",
             "summary": "",
-            "source": "UW-Milwaukee",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnd0RHJqQXFLQ01Kam9nU0NXbG1rM3hqNGVOTzZFa1lYc0lQWFRXZkVveC1fTWktVEdiZEx0UTFpM3lHYi0yeHZ3MGNQcXd0aTVCRVF4QWYxNDdLYkFPY1kwcUpLelZNLUM2b2tycXpKeHBpTUs0OTJERVdLLUp6a0ctV1E0V2R5Mzc0UkhVRWQ3NFN4MEZsMkl6enBPVWpmUHdjaw?oc=5",
+            "source": "Global Trade Magazine",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSlhRaHV3NFNKOGtKRVYxdG5Tb2xtb3hLRGItaVR4UkZQcC1GajVRdzFha284V25aV3I4RVh6azRmcV9icTVhUHdHNjgzWjNlTW9fRVh5UXQ0R25HdTI3UkRIb055eUY0ZE9BY2ZxUUtndjZ5SEdKeHREVDdGdjRLcVM4WDlXam1rWUx2TzNSZXRFTGpsRzhsZkczTDdsak1kVTNGNGFhd0dhdVpWbmhkX1JjcERQWGlyN3R4VzAwanRGOVdwVFd3VUVydnROOTkxblUxTlZhczlIOVhHZWV0eXdBTGVWNGs?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Stanford Health Care supply chain team | News Center",
+            "summary": "",
+            "source": "Stanford Medicine",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjVjZDRKbWJIZHpvVXV0Rm5pVG54R3ExSUt2ZUhmRTlmdjJCU0s0Q0wzNXRZVkFjbU13RUlIbXl4cmhGalhmRkM4ZVJxeXh1emNoNjJjbzRWWDNUbjQyLTlpQ21lNmhIcXhIaDhFTldKNlVuSVlOcXBMa2I2Q2tNM3JLUHVyMmxCYi02NzI3VjVpY19TdFBBVjlGaThpc1Iya29SS2NOc1pybUFTWkRrelR0c2VKTEd5M3JsWg?oc=5",
             "date": "2026-12-03"
           },
           {
-            "title": "UNK launches healthcare supply chain management minor in Kearney this fall",
+            "title": "How leaks in Nvidia's supply chain may have caused AI chips to end up in China",
             "summary": "",
-            "source": "KHGI",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWtscThWdHN0NWFWM2drMW1VUDBOOXpGeXBsUlc5QVRHU0JlTVItb1kyUGxqWXU3V2JMV0lpRE9XRUpqbE9SYThoa0xsdU5CLWFfZHk3Njk0ZWdtVlU2WVRjc29FR2V3Mnp3dVVxVF9xSWpJTXZ2OGFNZXpTTnpMUXlzdW9jMWI0dDJBQnJ5dzRKbllRSmkzWThuSDc5VlRLRVF0X2RWa0E?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Cargill emphasizes sustainability gains across supply chain",
-            "summary": "",
-            "source": "Food Business News",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3ltTVNUOWNQOTF0YmQ3OXNsWnMtTmI1ZDA0QWR3ZTNFTFhLR0gwN05PUjhzWlRLS3BHaWs1UFFzMVhoTDRXWjZSYmxfM05MQUswa2JUSUdraEt3OFVjOEh1eGppU2ROMkhURnBpU0NqZjZDM28tVTBZczVMU0p5U2FjRDJmNVNnVDc1WXZDOU1KdUVlajRXZGp2Z2ZjU2lKQkVZSmM5OFYzVGs?oc=5",
+            "source": "CBS News",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZE9nUjl4dmdKYmR2YnFGVkd6T1RzVXFwc3gycHluamlXME03WWZlQWo3NFhScEhIaENDWW10QjRpdXltSTJPbzdGLVdUSy1FTlBWZDlQREV6cGdMZlVFeTIwZXVuRE42WTJJQlkxWTFmZUFZV3UwVzdNRVJGN1ZmU2FQRnBhSk5Ta2tRSkhLVU5kVjFwWDQ5WS0ybjI5UTNHUDR0RmZ4R2gtem5fb0pn?oc=5",
             "date": "2026-12-03"
           }
         ],
@@ -1065,11 +1065,32 @@
             "date": "2026-12-03"
           },
           {
-            "title": "AWS「AIの拡散でサプライチェーン攻撃が3倍に」…ハニーポットで12分間の自動侵入を検知",
+            "title": "ステート・ストリート、韓国・台湾のAIサプライチェーンに依然強気も「調整で一安心」、資金はインドへシフト",
             "summary": "",
             "source": "BigGo ファイナンス",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83NVY3ZVJrZ08yM3A3bklxQlA3SkZ0NHB1YllyU05XVFEwRWc4QzBMYy1ua0RqVGhhem5IOFI5dUowcFFvTFBHZDNWT0s2RVlYOFUtUm00Y0h4MWtFRlhXX2djeVVTODVwbU1EenBsV0FTTTY4?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhNTlLZS1XTTQ0OEE2M0JYem1qRERVMWlGbWF3UzJ5V3VUOEhnamVfSm5MWXg0VWhHbWhIVjdnRUR4MUlhV3pSTGFYSmloWFJEdTlkZmRHRm1aRWtUT3FhYmQwMG5RTllsYWlJZnNIUVhPRHN0?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "「重要鉱物のサプライチェーン自立へ、官民『ワンチーム』での対応が急務」",
+            "summary": "",
+            "source": "매일경제",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10SVRtMWl6ck0tOWRxc0ZXVGFGZjN0ZE4xczYwNHkySXpiVW5GQ24xU1FLaVdyMDJqVWVmQUtvbE1wdTlFb2FGOTV2NWJhbUlqbFE?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "ビジネスエンジニアリング（B-EN-G）にランサムウェア攻撃、顧客向け会計・販売管理クラウドとサプライチェーン管理サービスが停止|セキュリティニュースのセキュリティ対策Lab",
+            "summary": "",
+            "source": "合同会社ロケットボーイズ",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUg3dmVvNjhCTjV5cHQ3SHg3bjBPUXRxbGJra1NVZkFWOVRqb2ZkMmh2UHpkeHFQOHc1MGZjcTE4cTRxNm1SN3FWdVpsNVZJOVl6cjNyQld1Q2JJU09WVWZRdnRqRDlRdms0bUZBVG5KdGRBOF9HVlhxdDhqZkRXbVBKckMzXzJwbFhPdHdMZHc3WU1NaGtTUkoydFE3NUstczZQRGJn?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "国連は、海上紛争地域におけるサプライチェーンの混乱リスクについて警告を発している。",
+            "summary": "",
+            "source": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczg2Z0ZJQlFDRHU1SGZNTnhPYlh3Q2JPS0R6YWxHOEZfVHJBNS1iZGhrMEFnUFpFelNIT05UT0dCcllVb25FMVRDODFtVGpOanFwWmVPYWxHRUllWXBsQ050SUY5MHh3NXFuTzJfUnhQSnloSEVfbjJMYlNVekM5VGp0MmFqc1pNdElfbGtuQy1BNm95MGtIMjdaaHhDYlpvM21OdFJiWng?oc=5",
+            "date": "2026-12-04"
           },
           {
             "title": "【日刊工業新聞連載：第七回】サプライチェーンを襲う「見えない災害」への処方箋",
@@ -1079,39 +1100,18 @@
             "date": "2026-12-03"
           },
           {
-            "title": "日本のサプライチェーン、緊密さがサイバー攻撃の弱点にも－トレンドマイクロCEOが警鐘",
+            "title": "小売業者が顧客に望むものを提供する上で直面する5つの課題",
             "summary": "",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11SjhXSlFvTGhIQzhCRENFZ1QwV0JkVlBienUwbmRwaUN4NzZBQzJxTUlHZVN3Vi1zd2lzZkY0dTdOcmhXWFYxU0VMTEVwbHNsdE5iMXBibDZrQUJ6YWxudUp5eTV0WkFoWmlWM2c4YnBaMVgxemp3?oc=5",
-            "date": "2026-12-03"
+            "source": "IBM",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2c5Tm9jMEJvRDJaSENUczhCR2huajAzSHk2UEJpbHFJVGR3eE1BeWdUb3p2R29mM3hsb3FQckJfa1NzbUVPdlpKQ2Jtd0J2RHRyOHI4NGVvOFROd3ZkVEN2T2tjVG1OWVV1a0VvWnBERW9wOTVCNVVmQWZpTjkzYVlrcng0NERhVXZ1RFFTcENCd2ROano1T3lsZVkwSFpTSkgzV2JB?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "2027年のサプライチェーンAI：エージェントが混乱に応じてリアルタイムに計画を再編",
+            "title": "供給網リスク管理の定着支援、Resilireなど",
             "summary": "",
-            "source": "Unite.AI",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWQtRm8xSEhpLTJZUTMtdi05RGRiMnJRM2hSeXQ0TF9mWlJXNmJVMVd1VWxBVjVzWi12N05nSFgxNTJlUDQ4UnNkaGh0UnQ3YWl1dFowOXpLTGJSRDQ3VEUxX0ZCUnlQQjllT1l5MWdFSWNvY3cwYWp2UmJzaEphUm5JemM1YmhqV3ZQWU9WbktYblBHZjNGdlFNMW0wanQ2?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "日本の自動車用ランプ大手「このままでは負ける」 中国サプライチェーンの強みに危機感",
-            "summary": "",
-            "source": "人民網日本語版",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZX3g5dnZMUWswZFRKVDBKUWllM3BWUUpaREtOUVNiM3lIYlhRSDZhRm96UDgyUHJOV09Qd1djdklXakp5MUFqR0dYbEhTOFROMU9VNjlvamRhdFkzQzhqRzZEdGZqVjA?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "鉄骨サプライチェーンを強化。大成建設、鉄骨ファブ・三水鐵工を子会社化",
-            "summary": "",
-            "source": "デジコン",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPUXQ3OEMwSV9HNzg2aUFUZERxcGNOSlZIT2RhSTNWNzh5ZFBtNlFJM3E2VXZ2UDRubTBqR1Y4Sm9JRC1IeGZZNmtTR1haeEZRcE53?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "プレスリリース：ResilireとHIPUS がパートナー契約を締結 サプライチェーンリスク管理の運用支援を強化（PR TIMES）",
-            "summary": "",
-            "source": "毎日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVEYxeUNZU1R4Z2lNalhNb3lUWEFwbUstOE9xWUFwVFhqWUh1dkROdFNxaDJyV2pKSS1PbVVSVWFKc0JjaC01cHF1eFVVeGVZYzdnTWZ2aXNDUGI0UThmWUs3VDVXc1NQ?oc=5",
-            "date": "2026-12-03"
+            "source": "LOGISTICS TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yemtNeVdBcTNMYmhQOE1YcEVsdEJQdVQyUXVZSVhpakxIOGwxblZ4eFpWcVU2RlFpU3l5b3Vwb2VGY3d1ODBjeVBR?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -1127,121 +1127,142 @@
       "items": {
         "zh": [
           {
-            "title": "【台灣醫療科技展】醫學中心領航！亞東醫院攜手遠傳串聯逾3,000家診所打造全齡預防保健網，實踐全齡健康管理",
+            "title": "【台灣醫療科技展】陞醫生技「AI醫藥平台」與婦科醫材「MesoVita媄泌」亮相攜手新加坡Esco Aster拓展東南亞市場，搶攻275.5億美元婦科商機",
             "summary": "",
             "source": "健康醫療網",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaUE1oS2dRUHEydXFQd0s4RmM5MUtwM19tYXNwMzlUSWtDTjRTbHcycUlFVUVyUEF3TDZBQnFLN3NWSmNjMl9fdkNzVW54Q0szS00zS1pR?oc=5",
-            "date": "2026-12-03"
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YRWd5Mnloa0JReE1rZGp1VUlYNlM3aUxIajlrWkRYUHhhQ0NuLWswZ2F3Y1hBS0pJc1l2NjU2TXc1d0ZCNDRyNVdNOWQtNlQxdDVqeldn?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "聯新國際亮相台灣醫療科技展！創新成果大展全方位健康照護實力 | 桃園電子報",
+            "title": "第 10 屆台灣醫療科技展/ 從心理健康到精準治療，經濟部展現創新成果！16 項前瞻醫療科技一次看",
             "summary": "",
-            "source": "LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHTThOb3pWZ0s0LUtfSjdsWGFvUllSSGR4XzAxYWQ3LUsxOWg0Q1FyT0R6aUdnWjFYcG9TMGJTd1IybWNYSnQ2YUptWDB1QjJ5ckFHb0dn?oc=5",
-            "date": "2026-12-03"
+            "source": "Heho健康",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iX081ZjlrSG1JZ0NtUFQ4RE1fWmF3a0o4QU0xdFFGelhheTMxQWZfZDd3ajBGLVUxekxGY25LRVBSSlNNeExpazdQRQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【台灣醫療科技展】新光醫院2026台灣醫療科技展登場展現智慧醫療創新能量深化臺日醫療合作健康深耕共創永續",
+            "title": "已經戒檳榔還是要檢查！遠離「口腔癌」必守三道防線",
             "summary": "",
-            "source": "健康醫療網",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3Mmp4anVaeEVPMGdlM25naUNIVVV0MWVBMnVSS1dld2hDSmVEMDZBNlk1aVFBa2RpaWdDdklqbmFBeUVWcUs5QnhwTHBSZFU1S2gxMlh3?oc=5",
-            "date": "2026-12-03"
+            "source": "鏡週刊Mirror Media",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3OTY3cEVyb3NLeWFya3hhSnI4ZFFUWl9lMVdPV0NlWERqbm1UZnF4MnllNEVLZ0d5Q21fa2hZcGhIMVNHWndGTHg0R0g4Q2dmUTNsTmdLY3lxc2RsV3lCUGFn?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "從遠洋船舶到偏鄉 高醫智慧醫療跨越山海守護健康 | 中華日報",
+            "title": "健康網》唐氏症聯盟年會在台北 各國病友齊聚",
             "summary": "",
-            "source": "LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uZ3RrQmZLbUIwWHc4UENlS0U2YVRMcDd5NHRBejdrUmwtUkpnUzNVampNdjluQW9tRkhTLXVvUXV2TGdpa1E0V0RUdUFrZ3pfdkZ2NnpNbFFrZWdoTVMxOHF3ZkFWVXBWY3RPWlJMU2Y?oc=5",
-            "date": "2026-12-03"
+            "source": "自由健康網",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRHpNZFBISnp4QjJJUERjY2YwOW8yeHQ5S3V4cXZBOUp5d0piWWhCT280SDVGQTBhVllNTlJZWDZGc1JrVHNaN1NBZ3JtSkEyeFZhRVlGbmhsR215QlB5OVlyUG0?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【台灣醫療科技展】2026台灣醫療科技展 馬偕紀念醫院推出臨床創新與智能應用成果",
+            "title": "長輩留意活動能力！身體機能在家就能測 「3種簡易坐站測試」一次看",
             "summary": "",
-            "source": "健康醫療網",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQazJ1dVN0V0tOVVpKZHM5NTNOQlNQVXRUdkVYelY3aG91ekI1Qk1SYXNKblVZdzV1SUhFY2NJRXA1eEJOMGZONXNqYUZ1b2YtME9yNHdn?oc=5",
-            "date": "2026-12-03"
+            "source": "草根影響力新視野",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HQUwtaXlqSGRQZl9LQW94SFJvTjQ2SThBcV9xUElfU19GVkZUQ2VSeVMzLUp5c2oxdmE0RklUNWgya2pTdTVvbmxR?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【台灣醫療科技展】2026醫療科技展中醫大暨醫療體系展現智慧醫療與尖端生醫創新實力陪伴型AI機器人首度亮相異體CAR-T與三抗新藥臨床試驗雙軌推進",
+            "title": "真健康醫療－Ｂ(02697)股價下跌8.12%，現價港幣$38.02",
             "summary": "",
-            "source": "健康醫療網",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ybE9GSUxaQ1JfdWJZVXNuYmRsR2F3T01kVzdzY1BPaS16eGY1RE5wbWZLdE0ybXAzaVFxQ3hSYmdQM21tRTVqX3hxUjlNb2dNTXlkYmJ3?oc=5",
-            "date": "2026-12-03"
+            "source": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ubEpBZWJvRUhoWHRmb0RTNWRMNXItUVk3VXd5V1FmbXJ2WEZCcmMtYURxYkl3czh6TngyRm5QQ2tvU256a0x1bV82X3FkeHBlLVRsNEFFMW9abVZOT3hBWTh4d0ljd2l3cDE2UWRvTzhCWnM?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "偏鄉精神疾病患者求醫不易！醫療團隊「直接到家」助穩定病情",
+            "title": "AI科技走入聽力照護 醫療科技展打造多聲道聆聽實驗室",
             "summary": "",
-            "source": "健康醫療網",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OQXp0aENrbkpfVl9GX3RXWTdlZzluUUU1NWVDU0cycXNiN3ZiNWYwVk9obWpLblZ3Q3NJTGw5RmU3cGk3MmRvbUd6ODJMdTFBcFIwOGRB?oc=5",
-            "date": "2026-12-03"
+            "source": "民視新聞網",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wZEtwS2JVMUlRMjRzd1JQX1M5bVc3NGwtXzlHOThwZXBOcXpoaDl6Si1GNHdWczM3QVNucjlzRUV3N0R5Vms4YVFsbVdFTERwSDdlMXdUbUtVb2NaNTB6dA?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "【台灣醫療科技展】從自閉症初篩到透析預警 臺大展現智慧診療與照護新應用",
+            "title": "膝關節退化只能換關節？早中期可評估「保膝」手術 3關鍵保留自身關節",
             "summary": "",
-            "source": "健康醫療網",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PRkpCMndOR2QteEVtMUl5WDR4MTlVaXVidnEyeWJVWFJhc051MHlORGxXZ3JsbVFYSHJULXgydF95SmcyX3pzNkNVM2VIZlBnaExFNER3?oc=5",
-            "date": "2026-12-03"
+            "source": "四季線上4gTV",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GcC1KS3NwLXBtd1ExOVBlOFlZVlZyZnNsdjNBMzduelg4QTl2bS1OaXUzUndrNW81a1Y3bGJ2TDh0NndaVTkxb0FOUGM3aFRiUEZDemJZTQ?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "en": [
           {
-            "title": "SGMC Health Foundation Launches Annual Lights of Love Campaign",
+            "title": "Examining Short-Term Limited-Duration Health Plans in 2026",
             "summary": "",
-            "source": "SGMC Health",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWZ1ZXZ1R3BuNVlPejd5TUZpS3hEcFg3dGZTMFNDMHhMT1JmT3Jyem1oQ3c2RjUtZzBzSzhSYTRiWXV3SnZYUV91QVY1ejI4MjFEeEdfUVNvQUl6V3M4TDhlT0dwaGhDZEFVakYxMVl1NnBfeWtSbFFZMktYVjhGdzdZWUY4UjNiTnVXag?oc=5",
-            "date": "2026-12-03"
+            "source": "KFF",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTcyTnZEMnRGY3JZa3EzVHg4ZkJ3eWlNaFh2Q3VNMV9Id202UDRyWE8xNlU2NElXSERScE9rYm1jNkoweXE0eVhfWjNrZ1JLclJDODQ0d3dHb3lJMTg3SXgzQk96ZndDMkZRbzQ4TUloeWYxUjQyN1NOazlGUWViWUdGeFdXeVB4YUppMVF1c0hIb2IxRHJHdGVLa0ZjZGFNU2dHaklBUHJGWmlZ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Global health officials eye spread of new COVID variant",
+            "title": "Bridging Emergency Departments and Addiction Care",
             "summary": "",
-            "source": "CIDRAP",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWlVZMmtqbm5aYTBhNzM4VUtHZFNaeVVIaVNNS294TnA3MFVFT2dxZ3oyUGRMQll3X0RHNWVFS3JtdjNCMlJvOVBoekVkZ2ZiU01kTlpMNUIxQmh3TzJOaU5feElZLTl2ei0tYXpPTzJuVWQzRTJaTndVR1gycWlvY3VKUllVc0RtaVBMblNRLVlrZw?oc=5",
-            "date": "2026-12-03"
+            "source": "Hopkins Bloomberg Public Health Magazine",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2hiOHVKb0M4T0xxNlhKUElaZEl6VW9XVXA3NTlhalE3Q3ZnbDdnQzBNcFp6Y0w1TjNhb2VzeXFVT01tclBuTFlleHhKUENTUGRaQktvaHBWdi1nTE1vMUNfTEhJMlFNcXFmVFAzMHF5UjI3NDdfOWpKQ0gyQlY2Wl92cmVtM09nV0diUklWejh0SC1rcXJj?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "How Iowa lead blast could harm health over time—and how to avoid exposure",
+            "title": "Don’t leave public health leaders isolated and exposed",
             "summary": "",
-            "source": "Harvard T.H. Chan School of Public Health",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHVuVjRBNklDTzhMY2lXdUhRTk9Ta0xMaXVZMjZtWWdBNGFVNDB4TlQzSVEwTHM5MmVQVVBpdE1HT3M5bWR6Nlp5OFVJV3ZfejNlWk9SNVFZQ3ZwalJsNnQzdUFCb19uX3VpYllOaWJoLVBpbGFkaUthN2ViQXRpYm9LZzZINUpRMnFVTDhnWjV2dGNzT0dIQzF2aWYxUXk1WWZIdlEyaw?oc=5",
-            "date": "2026-12-03"
+            "source": "Nature",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTR3Z0aUhLaDgyZTVuSjFjQUNfUmZZekhPTlpTVmF3ZGFfc0lJbWpLTmY0SlYxNE05TThUbm5zNjZZUFJwRUU2ZGJCZHVCWEh2RkdVazJqSktDQzBmWFNj?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Oregon lawmakers weigh universal healthcare plan that would replace insurance premiums with taxes",
+            "title": "Total healthcare spending as a share of GDP, 2023 | Global Health",
             "summary": "",
-            "source": "OregonLive.com",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ1U1UDVnbktPLThPdmV6Smw0akItZ0ZELWFTRmVyOG92THotTW04WkQ5TTZOWmliRTQwT0VXRHQ3NHIwYnNrS1R3RFFuRGhWeEdQaEltMW84RzQ5dzZmM1ZSYXlyZW5UVkhzckdtTWxJd3RPRVR3NGNxdzl0UXBVZ3ZYWEJtNTVVX1BYNExxb3hhbDFHb2ZvWk9QbGVRUi1OcUtvNVVPcnA1RElsbENQR1dzS3JORWJvekVlZUxYajJfUzRIZUdETTk3S21DcGRzVzJOZGlMQTdfeTJE?oc=5",
-            "date": "2026-12-03"
+            "source": "Our World in Data",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGs3VDBnWHFmdjJDTnltWTlaY1Fxc2JVYkY2MzFZTFlUTFNfRXIwUjNLWkJsMmJuYTRfUTk2SUozcll6MnhTU0o4Y0wyZWxTUERnU1BnMWdEdS1hdExBXzBHT01NRnRHX2plRUhtSDdYV3BLajROXzVfdFpjUVM5VnA3VDdUOG5jMmxsam00R2E1UnMtTzBfUnpQbUVlQjFXSzRLRU1vaFdvV1JFOVdmUVE1VEJjSThxRzJGQngwVDhqRTNZZHFfMjRpNklRZXp4SDVFa3hUS05TUQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Emory School of Medicine receives $15 million to study healthy aging in people with HIV",
+            "title": "Tackling California’s Health Care Affordability Crisis",
             "summary": "",
-            "source": "Emory News",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2FSNjBZcE5EeEFfaVVENEVjLUIzWGZOMEZ3NFZqVTIyV1o3ZnV4bnF6dlh0OHk5OGR5TkhwRzRpY0hfN1Z2MTFncmhreHJPb1lXcjctQTJFWEN3dVlaeVVHNzUwdThCU0JSM0ZGMnROMTFxWUh2ZmxYUGh3N0ZDd3g1LWp2eTRBU0l6bnZoVHlUeEJvVnJLZXoySjZ0QQ?oc=5",
-            "date": "2026-12-03"
+            "source": "California Health Care Foundation",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16LTg3VFo0WUFfbC1jRzl4N0xXak8zcURVMTNBSjJyRGJxZEV1MTRXVGxBSDdTV2ttSVVLbXBWSUhfN2t2YmE2cWtvVUpMYmJGWHBTSzJ2MVh0LTcwQnhjdVEzUUtsdWZCTi04ZWlTVERCLTcxdXRsQ1V1Yw?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ECU Health Analytics Summit embraces innovation to improve care",
+            "title": "Catholic health system nurses appeal to church’s teaching as they seek respect for their union",
             "summary": "",
-            "source": "ECU Health",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE9WQTZiSzZXQVY1Vll5a2lzcHl3TDg2WVZHYm8yeUdRNURqTjVKcVNCTlN2UTFIcnhUU1BVdUg3blBUWTVSSGpKdEFjRC03NWhQMWM1NnlDMndCLWRXdFlySzM5WElBdzdTRy1UY1pPLWpLem5OOEpHWFRLZWxad0h3XzE2SW9hZEhzaUl1MjNvUG04?oc=5",
-            "date": "2026-12-03"
+            "source": "Wisconsin Examiner",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUENaTFRWYVpoaHYzclVmVGhIZURZdEVtaENRRWtPODdoQkM5NWF5U1BPY0I3Vkg2MVh6aWkzekYtLTRhUEs0RVNrUHd2THo2TE9yLWQxSWhTWTdYMVhEdTZWN1NFcmI4dW1XS202d0VMU240cVY4dGNqamZKNmFRWXJwX19FZzdLZ3dhTnJDZ29ManJGd09uYUVtdDlNS0lLV2JXcHJFSDAzZHNELWpJU2VVNzhDRjJRVVd6Nk5TZkhabmJSWUVYaEpmSU10aUdK?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Healthy holidays go beyond the dinner plate at VA Northeast Ohio Healthcare System",
+            "title": "Rep. Schmaltz: Strengthening mental health support for first responders must be a priority",
             "summary": "",
-            "source": "VA.gov",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYjhNQ2pVektHOHZhVlJxN2RaaHJDVEZ4NURiUGFpLWY0N0pKRGZtOWtuZ3NkcHpqbTk1dTFPSk1GRzg3XzFDbDJWM3Rka0lOM0tlNDEtMWstY1EtQ2lnNVNUemxlbnZDaGF1eTJXX0dPWHFwWFhmOFRzYzlqNFc1NmpnSzRyLTRRUURrckJtZFBlYWY3TExVU0Z5N0ZWWURweDhZZXJZc3hoVVNqeDIxcVJyc1lUSUk3UTR1eVVMQmVoUm1aLXFpOEVrNnVOWjdaQkE?oc=5",
-            "date": "2026-12-03"
+            "source": "Michigan House Republicans",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjdxamU1bTNzRWNUdHVRNEVSanBCalRDVTdXV0NGYVMtNzJ2RktZMXc0dk9iTnUwVy1hMWdxd2tSc2s2TmhNa2xMdEk1MjdLMUhNNUc3T05DQ0JEcGFpVXlxcThOOG0tc211R0lJTnJoNGthVDFlZWN2MnRSa2UzOTItSkQtYWF2Y09ZYWRLYml4RGVnNTE2NXZDS21uLUVyU3NGWERkYUZMdUlTbkZoUWNnWUhLQQ?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "Problem Solvers Caucus Advances Affordability Agenda with House Passage of Seniors’ Health Care Bill",
+            "title": "Male Fertility Testing May Offer Clues to Broader Health Risks",
             "summary": "",
-            "source": "Problem Solvers Caucus (.gov)",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWEsxZmFqa3NzWktNeERZWTg5bUprazc1eTNjMTEzY0NKY1pCbkh0LXViYzl6Qm82dDVkS0ZHeEhva3lhNy10b1ZQM3o0cEtKQVZaTTFmbVlkOG54QThDeXJMem9fckxPZTZZS0t5VlhGQkVQR3JSX1pUTzAycndjTk0xeVE?oc=5",
-            "date": "2026-12-03"
+            "source": "Cleveland Clinic",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlZqNkFmekkzWU04MXc5dlpHZXhIeTNRUUJjOE9Yd21naEh0OGRCY1JQTjdXSFg1QmJMQkV5N1pXX2l3U3lxLS1QVjdCeFhva0p6RWs2NU9NMWZYU1ctR0pDLTlLTXhtQU9DRGpOUGlsLWFTR0lhMTRtY3dnWDNUNEwxY05CSjB3NTQxR1ZUeHFPT05UemZsc2stdGNvcjJ2cVE?oc=5",
+            "date": "2026-12-04"
           }
         ],
         "ja": [
+          {
+            "title": "健康診断予約システムに不正アクセス 保険証番号など漏えい | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ、医療・健康",
+            "summary": "",
+            "source": "NHKニュース",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jSFZiY2Z3bzZOS0JfRnNLVUpiZ3U0dEZCNFdMVWxnZGQ2a2steEtyT2JXdTdDQ3lCT1FvckxkdWhwR2h1WEZEb1hDRWdGSkhhS1BlMGFjSGhvM2xTbDRn?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "集まれ！薬剤師・薬学生「病院・薬局合同フェスin滋賀」を開催します",
+            "summary": "",
+            "source": "滋賀県",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KSnRNbTRtQ2lUQU9WLWFQX2ZIQUN1NGE5MnJCSVVZSHo0cUN0QnRtazc4ajRIMWp3VldxRDgwUWNJU0ZqSUhqa3pKTnEwZ1FzMlZvdVA0bw?oc=5",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "日本生命、佐賀県との「ニッセイ医療費白書」を活用した公民連携での健康増進取組について発表",
+            "summary": "",
+            "source": "日本経済新聞",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EeTNaRzhDem5UeU84SkswdTlReHYwSWRVX2kxdEZwM2k2UGUxbFo5c1hFUUo1Rk1NYkppNlhqb1l2LU85TGZhVkl2eXUxYVhZWlBFZDRmcW9BaWdoSkUtclpVMTNTbWl5TTRv?oc=5",
+            "date": "2026-12-04"
+          },
           {
             "title": "自民党合同ＰＴ ＡＩ駆動型の医療基盤実現へ提言とりまとめ サイバーセキュリティ強化と医療ＡＸが軸",
             "summary": "",
@@ -1250,53 +1271,32 @@
             "date": "2026-12-03"
           },
           {
-            "title": "こころとからだを整える睡眠と休息",
+            "title": "制度を使っても払えない医療費 男性はぜんそく治療薬を辞退した [大阪府]",
             "summary": "",
-            "source": "周南市",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LNlBPOUFUOERPZ1dwMGxaOEh6SUhVY19oZFNncXJUOXRRZUhFRnFxaHBwY3Rva0wzWlJ5aUxkVjFWNXo2bVJzNm0xaEJFamhNcmZKdEZwVEZQRUlva1I1Z2pB?oc=5",
-            "date": "2026-12-03"
+            "source": "朝日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsWGZrbGtDRUI2a2NrakxDb044U3J2b2FoUGhIZzd1WUJlcFpUaklqemtqeFdHalR6bUpzcmp3a0U1VHEzUHlLOWtJSnpuSEhRS0tSQ3k0dlhjZXgxemJ2QlcxbGJyVFE?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "ＭＡＳＨを知って肝臓の健康を守ろう 俳優・井浦新さんが啓発キャンペーン",
+            "title": "患者情報、アプリで共有 岩手・二戸地域のＮＰＯ法人が作成 入退院時の負担を軽減",
             "summary": "",
-            "source": "読売新聞",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5R1lNRDdTQ3djUXVUdFhlcWZhdHVjSnNFNF9NSi11X2VsaWYwYTU3RUJkTVpTVE85Smdidm5tVHJMU3JRQXNCYjN4TzlvREFBbUFLWU12UzJ3R1VVai1ld1Y1Y2NHUkIzWC1pTW1B?oc=5",
-            "date": "2026-12-03"
+            "source": "WAM NET",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56eVV4T3AxdWNYdmlTV3FYaTNtZHlqWUlSMlZRbG1vRDJySFQ2WE4yR2RCR3lad3k1ZEpmVVozZHFucGFGVklYR1ozN3VlTFlPZ0xFbnNtVU5uWUVWcnJmS2lYYVZ4QVoxMXJxY2hR?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "都健康長寿医療センター、高齢者の遺伝子異常で知見",
+            "title": "リアルタイム・ヘルス・モニタリング・デバイス市場、2035年に1,751億9,000万米ドルへ拡大 医療と日常生活をつなぐデジタルヘルス革命が加速",
             "summary": "",
-            "source": "化学工業日報 電子版",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HTlNTcERnMy0xUF9nVG84bFRUUHc1cWhXdzFfMXA3T0Zhal9yc01rSmRQbDhaOG9SLVlPcmo2bVNhWHdZbmxpYXNBbDc1d0JGbDlJ?oc=5",
-            "date": "2026-12-03"
+            "source": "Newscast.jp",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uZm4ySnUxR0JMcTNNZlVrT3ZxcWZTMW1XT3NDV1Yya1g1aHZXTi1DXzZyWGxQeEQ4OUEzQ2hoYjdrN3B6T1hmSmpzY29DUm8?oc=5",
+            "date": "2026-12-04"
           },
           {
-            "title": "後期高齢者医療保険用システムの更新にかかる受付の一時中止について",
+            "title": "インフル感染者、今シーズン最多 ６週連続で増加:医療・健康",
             "summary": "",
-            "source": "www.town.ashoro.hokkaido.jp",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tdjZobVZrTlpDR19JN09WVXk2Yjl0U3ZESmRMV0puYTVmZjJsVHJNLWJjWjJwWEVweWNBQS1CNlhvVElMMXpoVUNQNFRXSnloUEpUNHpybkRHRXk5SHdJZFZSZjE5R3I4cWVmRldvTDVyajNUQlh3?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "女性の健康や運動の大切さ考えるシンポジウム",
-            "summary": "",
-            "source": "NHKニュース",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wWTdsSDRzem5wZTIyUmVEUE9ES1N5LUNDRXRDWTNHdlM2MkJLMUs5U0xodnJzODBTYkJydEprYzUzOE1xTy1rWWc0YUpZVWxZbXJId0luVmtwY2NXUGt3?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "扶養家族分の負担上乗せも＝厚労省、健康保険料で検討",
-            "summary": "",
-            "source": "時事メディカル",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Vb3JDUEs2VUNPYjl0cF80Y18zeXd2ZUk4UEUyaXI2OE93MVJTRlJwRVVxbEMtUkFnYzJlTDU5eHFzS0otT2NnYnNkMA?oc=5",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "2027年のテクノロジートレンドを先取り 医療・AIなど、専門家約50人が厳選した100の先端技術",
-            "summary": "",
-            "source": "ウーマンズラボ",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TNGY5NWNCa2szN1RXZFdPajR1R2Q2dVdIbWJmOEU3em5acDJrOVRYeUlGYVU5M2J1MVZaRjZvOVpfN2REMGx6Ylc3RFQ5c2dt?oc=5",
-            "date": "2026-12-03"
+            "source": "福島民友新聞社",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yczJ4MjI0dGhLQ0tNZHNUS3VTNThnekhNbld4YW5LcUQ1b2tQYm9nNGpCRFh4TG5XbkZ2NUxMYkhBY0RIeXlXZDVidUNDTlRZUmV0YmJ3MjBsYWVKX1JHbHdYd3ZkaDdVTFE?oc=5",
+            "date": "2026-12-04"
           }
         ]
       }
